@@ -1,0 +1,45 @@
+# Filed in Japan
+
+> Japanese company filings, read and translated into English. Often from Japanese-only sources such as EDINET. Information only, not investment advice.
+
+## Pages
+
+- [Home](https://notes.hibiki-tech.com/): latest articles
+- [About](https://notes.hibiki-tech.com/about/)
+- [Contact](https://notes.hibiki-tech.com/contact/)
+- [Privacy Policy](https://notes.hibiki-tech.com/privacy/)
+
+## Articles
+
+- [Toyota Motor (7203 JP): five-year shareholder returns rise from JPY 7tn to as much as JPY 14tn](https://notes.hibiki-tech.com/posts/2026-11-28-toyota-shareholder-return-doubling/): Profit growth was modest; the bigger number was the return plan, and its low end includes a JPY 3.7tn tender offer for Toyota Industries
+- [SoftBank Corp. (9434 JP): operating profit up 2%, or 13% once last year's one-off is excluded](https://notes.hibiki-tech.com/posts/2026-11-25-softbank-h1-underlying-growth/): A JPY 58.9bn remeasurement gain in the prior-year first half holds the headline number down
+- [Toyota Motor (7203 JP): net income up 26.1%, well above the 9.2% rise in operating profit](https://notes.hibiki-tech.com/posts/2026-11-22-toyota-interim-buyback/): The gap comes from lines below operating profit, a lighter tax charge and a 7.7% smaller share count
+- [SMFG (8316 JP): net income forecast raised to JPY 1.9tn, half of it environmental](https://notes.hibiki-tech.com/posts/2026-11-19-smfg-upward-revision/): The company's own breakdown puts JPY 100bn of the JPY 200bn upgrade down to rate rises and one-off items
+- [AISIN (7259 JP): the buyback's cash ceiling is running out ahead of its share ceiling](https://notes.hibiki-tech.com/posts/2026-11-18-aisin-buyback-progress/): 77.5% of the JPY 100bn limit used against 57.7% of the 65m-share limit, because the average price sits above the cap-implied JPY 1,538
+- [Nissan Motor (7201 JP): back to an operating profit, still a JPY 39.7bn net loss](https://notes.hibiki-tech.com/posts/2026-11-17-nissan-h1-operating-profit-net-loss/): Interest paid rose JPY 13.1bn to JPY 63.4bn, and special losses and taxes took the rest
+- [Suzuki Motor (7269 JP): the full-year plan implies a 28% fall in second-half operating profit](https://notes.hibiki-tech.com/posts/2026-11-15-suzuki-interim-guidance/): First-half operating profit rose 5.5%, but the full-year forecast did not move — the difference sits in October to March
+- [Sony Group (6758 JP): forecast raised by JPY 500bn in sales and JPY 150bn in profit](https://notes.hibiki-tech.com/posts/2026-11-14-sony-q2-guidance-raise/): The added profit equals 30% of the added sales, but only three segments grew sales at all
+- [ROHM (6963): ordinary profit down 48.4%, yet the full-year forecast went up 47%](https://notes.hibiki-tech.com/posts/2026-11-08-rohm-revision-vs-quarter/): The raised numbers assume the second half roughly doubles its operating margin without selling more
+- [Toyota Motor (7203 JP): guidance raised and buyback increased, while net income stays 7.2% down](https://notes.hibiki-tech.com/posts/2026-11-07-toyota-upgrade-buyback/): Operating profit flips from a decline to a gain, but the lines below it pull net income the other way
+- [ANA Holdings (9202 JP): revenue forecast raised JPY 100bn, operating profit held at JPY 150bn](https://notes.hibiki-tech.com/posts/2026-11-06-anahd-guidance-raise-fuel/): The extra revenue meets a matching rise in operating expenses, JPY 76bn of it fuel
+- [MUFG (8306 JP): dividend per share up 3.1x in four years](https://notes.hibiki-tech.com/posts/2026-11-05-company-spotlight-8306/): A Japanese megabank group, read straight from its EDINET filings
+- [Ichikawa (3513 JP): 64% of the net income upgrade is a tax accounting effect](https://notes.hibiki-tech.com/posts/2026-11-02-ichikawa-deferred-tax-revision/): Raising the interim net income forecast to JPY 1,180 million, read from the company's own disclosure
+- [Panasonic Holdings (6752 JP): guidance raised 20.3%, and AI was not the only reason](https://notes.hibiki-tech.com/posts/2026-10-31-panasonic-guidance-raise-not-only-ai/): The biggest item behind second-quarter adjusted operating profit was price revisions and rationalisation, not volume
+- [Sapeet (269A): revenue forecast raised, operating profit left at JPY 0.12bn](https://notes.hibiki-tech.com/posts/2026-10-30-sapeet-269a-revenue-up-profit-flat/): Nine months of profit already beat the full-year plan the company chose not to change
+- [L is B (145A JP): net income up 10.6x, and still no dividend](https://notes.hibiki-tech.com/posts/2026-10-29-company-spotlight-145A/): A field-work chat app sold by monthly subscription, read from its EDINET filings
+- [Shiga Bank and Senshu Ikeda (8366 / 8714 JP): integration talks, no bank merger planned](https://notes.hibiki-tech.com/posts/2026-10-25-shiga-bank-ikeda-senshu-integration/): Two Kansai regional banking groups confirm they are studying a joint holding company, read from their own disclosures
+- [DISCO (6146 JP): operating profit rose 47.9%, outpacing 32.1% revenue growth](https://notes.hibiki-tech.com/posts/2026-10-23-disco-ai-hbm-midterm-earnings/): A Japanese chip-equipment maker's first half, read from its own Japanese-language disclosures
+- [Metaplanet (3350 JP): revenue up 8.4x, and a JPY 95.05bn net loss](https://notes.hibiki-tech.com/posts/2026-10-22-company-spotlight-3350/): A bitcoin treasury company on the Tokyo Stock Exchange Standard Market, read straight from its EDINET filings
+- [Takeuchi (6432 JP): revenue up 16.0%, operating profit up 3.4%, and a JPY 15bn buyback](https://notes.hibiki-tech.com/posts/2026-10-18-takeuchi-6432-h1-guidance-buyback/): A Japanese compact-excavator maker pairs a modest profit gain with a bigger payout
+- [CaSy (9215 JP): net income up 8.3x after its first consolidated year](https://notes.hibiki-tech.com/posts/2026-10-18-company-spotlight-9215/): A Tokyo home-services matching platform, read straight from its EDINET filings
+- [Takashimaya (8233 JP): operating profit up 16.4%, net income down 24.5%](https://notes.hibiki-tech.com/posts/2026-10-17-takashimaya-8233-net-profit-down/): The two numbers parted company below ordinary profit, not in the stores
+- [Kakaku.com (2371 JP): the JPY 1 that moves a tender offer](https://notes.hibiki-tech.com/posts/2026-10-16-kakaku-2371-tob-one-yen/): How a one-yen bid increase shifts two conditions at once
+- [TOHO (9602 JP): operating profit down 24.8% as costs rose 19.8%](https://notes.hibiki-tech.com/posts/2026-10-15-toho-9602-interim-profit-down/): Revenue barely moved; the hit to profit came from expenses, not from the box office
+- [Nitto Boseki (3110 JP): operating profit up 4.3x in three years](https://notes.hibiki-tech.com/posts/2026-10-14-nittobo-3110-operating-profit-4x/): A Japanese glass-fiber maker, read straight from its EDINET filings
+- [JINS HOLDINGS (3046 JP): revenue up 14.4%, operating profit down 5.3%](https://notes.hibiki-tech.com/posts/2026-10-14-jins-3046-sales-up-profit-down/): Gross profit grew; SG&A grew faster, and overseas stores covered part of the gap
+- [Tobu Jujo (3297): what sits behind a 72.56% tender offer premium](https://notes.hibiki-tech.com/posts/2026-10-13-tobu-jujo-3297-katitas-tob/): A JPY 2,000 offer, the book value it is measured against, and four rounds of negotiation
+- [Fast Retailing (9983 JP): Europe and North America overtake Greater China](https://notes.hibiki-tech.com/posts/2026-10-11-fastretailing-9983-west-overtakes-china/): The profit engine moved west in FY2026, while net income guidance points to a slower year
+- [Himaraya (7514 JP): a net loss of JPY 0.86bn while operating profit edged up](https://notes.hibiki-tech.com/posts/2026-10-10-himaraya-7514-impairment/): A JPY 0.98bn impairment pushed the sports retailer into the red, but the core business held about flat
+- [Three Japanese data breaches, read from the companies' own statements](https://notes.hibiki-tech.com/posts/2026-10-09-data-leak-roundup/): Times Car, Citizen Watch and infoQ — what each disclosed, and what the three have in common
+
+See https://notes.hibiki-tech.com/sitemap.xml for the full list (37 articles).
