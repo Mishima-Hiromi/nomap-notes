@@ -11,6 +11,7 @@
 
 ## Articles
 
+- [SoftBank Group (9984 JP): net income up 4.3x, operating cash flow in the red](https://notes.hibiki-tech.com/posts/2026-11-29-company-spotlight-9984/): An investment company whose profit swings with the value of its holdings, read from its EDINET filings
 - [Toyota Motor (7203 JP): five-year shareholder returns rise from JPY 7tn to as much as JPY 14tn](https://notes.hibiki-tech.com/posts/2026-11-28-toyota-shareholder-return-doubling/): Profit growth was modest; the bigger number was the return plan, and its low end includes a JPY 3.7tn tender offer for Toyota Industries
 - [SoftBank Corp. (9434 JP): operating profit up 2%, or 13% once last year's one-off is excluded](https://notes.hibiki-tech.com/posts/2026-11-25-softbank-h1-underlying-growth/): A JPY 58.9bn remeasurement gain in the prior-year first half holds the headline number down
 - [Toyota Motor (7203 JP): net income up 26.1%, well above the 9.2% rise in operating profit](https://notes.hibiki-tech.com/posts/2026-11-22-toyota-interim-buyback/): The gap comes from lines below operating profit, a lighter tax charge and a 7.7% smaller share count
@@ -40,6 +41,5 @@
 - [Tobu Jujo (3297): what sits behind a 72.56% tender offer premium](https://notes.hibiki-tech.com/posts/2026-10-13-tobu-jujo-3297-katitas-tob/): A JPY 2,000 offer, the book value it is measured against, and four rounds of negotiation
 - [Fast Retailing (9983 JP): Europe and North America overtake Greater China](https://notes.hibiki-tech.com/posts/2026-10-11-fastretailing-9983-west-overtakes-china/): The profit engine moved west in FY2026, while net income guidance points to a slower year
 - [Himaraya (7514 JP): a net loss of JPY 0.86bn while operating profit edged up](https://notes.hibiki-tech.com/posts/2026-10-10-himaraya-7514-impairment/): A JPY 0.98bn impairment pushed the sports retailer into the red, but the core business held about flat
-- [Three Japanese data breaches, read from the companies' own statements](https://notes.hibiki-tech.com/posts/2026-10-09-data-leak-roundup/): Times Car, Citizen Watch and infoQ — what each disclosed, and what the three have in common
 
-See https://notes.hibiki-tech.com/sitemap.xml for the full list (37 articles).
+See https://notes.hibiki-tech.com/sitemap.xml for the full list (38 articles).
