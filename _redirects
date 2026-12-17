@@ -1,7 +1,6 @@
 # 旧 /ja/ の日本語版は根へ移した(2026-12-17)
 /ja / 301
 /ja/ / 301
-/ja/* /:splat 301
 
 # 旧英語版(根)のうち、移した後の根に同じパスが無いものは /en/ へ
 /category/deals/ /en/category/deals/ 301
@@ -147,3 +146,6 @@
 /images/2026-12-06-modec-6269-guidance-raise-buyback-bar1.en.png /en/images/2026-12-06-modec-6269-guidance-raise-buyback-bar1.en.png 301
 /images/2026-12-06-modec-6269-guidance-raise-buyback-table1.en.png /en/images/2026-12-06-modec-6269-guidance-raise-buyback-table1.en.png 301
 /images/2026-12-06-modec-6269-guidance-raise-buyback-table2.en.png /en/images/2026-12-06-modec-6269-guidance-raise-buyback-table2.en.png 301
+
+# 旧 /ja/ 以下は根の同じパスへ
+/ja/* /:splat 301
