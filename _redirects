@@ -147,5 +147,15 @@
 /images/2026-12-06-modec-6269-guidance-raise-buyback-table1.en.png /en/images/2026-12-06-modec-6269-guidance-raise-buyback-table1.en.png 301
 /images/2026-12-06-modec-6269-guidance-raise-buyback-table2.en.png /en/images/2026-12-06-modec-6269-guidance-raise-buyback-table2.en.png 301
 
+# 日本語版の旧カテゴリ → 新しい分野
+/category/market/ /category/company/ 301
+/category/market /category/company/ 301
+/category/company-spotlight/ /category/company/ 301
+/category/company-spotlight /category/company/ 301
+/category/trend/ /category/economy/ 301
+/category/trend /category/economy/ 301
+/category/life/ /category/society/ 301
+/category/life /category/society/ 301
+
 # 旧 /ja/ 以下は根の同じパスへ
 /ja/* /:splat 301
