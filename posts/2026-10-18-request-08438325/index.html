@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../style.css?v=49977952">
+<link rel="stylesheet" href="../../style.css?v=c5604b9a">
 <meta property="og:image" content="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8065890671425926" crossorigin="anonymous"></script>
@@ -32,121 +32,121 @@
 <header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark" aria-hidden="true"></span>Filed in Japan</a><div class="links"><a class="plain" href="../../about/">このサイトについて</a><a class="plain" href="https://x.com/Pochin_shachou" rel="me">X</a><a class="plain" href="https://note.com/pochin_shachou" rel="me">note</a><a class="plain" href="../../en/" hreflang="en" lang="en">English</a><a class="btn ghost" href="../../search/">検索</a></div></div></header>
 <main>
 <article class="narrow">
-<div class="post-head"><a class="back" href="../../">&larr; 記事一覧</a><div class="chips"><a class="tag" href="../../category/tech/">テクノロジー</a><time datetime="2026-10-18">2026年10月18日</time></div><h1>Cloudflareとは</h1>
+<div class="post-head"><a class="back" href="../../">&larr; 記事一覧</a><div class="chips"><a class="tag" href="../../category/tech/">テクノロジー</a><time datetime="2026-10-18">2026年10月18日</time></div><h1 class="bx">Cloudflareとは</h1>
 </div>
 <div class="prose">
-<p>個人ブログを運営していると、サイトを速くするために「Cloudflareを入れるといい」と聞くことがあります。</p>
-<p>ただ、Cloudflareが何をしている会社なのかと問われると、すぐには答えられないかもしれません。</p>
-<p>Cloudflareは、あなたのサイトの前に立って、すべての通信をいったん受け止める関所のような存在です。</p>
-<p>この記事では、CDN、WAF、DDoS対策、SSL/TLS、DNSという言葉の関係を、順番にかみ砕いて整理します。</p>
+<p>個人ブログを<wbr>運営していると、<wbr>サイトを<wbr>速くする<wbr>ために<wbr>「Cloudflareを<wbr>入れると<wbr>いい」と<wbr>聞く<wbr>ことが<wbr>あります。</p>
+<p>ただ、<wbr>Cloudflareが<wbr>何を<wbr>している<wbr>会社なのかと<wbr>問われると、<wbr>すぐには<wbr>答えられないかもしれません。</p>
+<p>Cloudflareは、<wbr>あなたの<wbr>サイトの<wbr>前に<wbr>立って、<wbr>すべての<wbr>通信を<wbr>いったん<wbr>受け止める<wbr>関所のような<wbr>存在です。</p>
+<p>この<wbr>記事では、<wbr>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNSと<wbr>いう<wbr>言葉の<wbr>関係を、<wbr>順番にかみ砕いて<wbr>整理します。</p>
 <h2>要旨</h2>
 <ul>
-<li>Cloudflareの本質は「サイトを速くするCDN」ではなく、DNSを書き換えるだけでWebサイトの全通信が通過するリバースプロキシ（インターネットの関所）である。</li>
-<li>学ぶ価値は、CDN、WAF、DDoS対策、SSL/TLS、DNSという別々に見える技術が1社のネットワークに束ねられている構造を一望できる点にある。</li>
-<li>全Webサイトの約27.6%がリバースプロキシとして使い、リバースプロキシ市場では85.8%のシェアを持つ。</li>
-<li>2026年、その関所はAIエージェントやクローラーという人間以外のトラフィックを仕分け、課金する入口へと役割を変えつつある。</li>
+<li>Cloudflareの<wbr>本質は<wbr>「サイトを<wbr>速く<wbr>する<wbr>CDN」ではなく、<wbr>DNSを<wbr>書き換えるだけで<wbr>Webサイトの<wbr>全通信が<wbr>通過する<wbr>リバースプロキシ<wbr>（インターネットの<wbr>関所）である。</li>
+<li>学ぶ<wbr>価値は、<wbr>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNSと<wbr>いう<wbr>別々に<wbr>見える<wbr>技術が<wbr>1社の<wbr>ネットワークに<wbr>束ねられている<wbr>構造を<wbr>一望できる<wbr>点に<wbr>ある。</li>
+<li>全Webサイトの<wbr>約27.6%が<wbr>リバースプロキシと<wbr>して<wbr>使い、<wbr>リバースプロキシ市場では<wbr>85.8%の<wbr>シェアを<wbr>持つ。</li>
+<li>2026年、<wbr>その<wbr>関所は<wbr>AIエージェントや<wbr>クローラーと<wbr>いう<wbr>人間以外の<wbr>トラフィックを<wbr>仕分け、<wbr>課金する<wbr>入口へと<wbr>役割を<wbr>変えつつある。</li>
 </ul>
-<h2>1. Cloudflareとは何か、「CDN会社」ではなくサイトの前に立つリバースプロキシ</h2>
-<p>Cloudflare, Inc.は、2009年に設立され、2010年9月にサービスを開始したアメリカの企業です（公式サイト <a href="https://www.cloudflare.com/ja-jp/）。">https://www.cloudflare.com/ja-jp/）。</a></p>
-<p>日本では「CDNを提供する会社」として紹介されることが多いのですが、これはCloudflareの一面でしかありません。</p>
-<p>Webサイトを見るときの通信には、決まった流れがあります。</p>
-<p>通常は、利用者のブラウザがDNSに問い合わせてサーバーの住所を知り、そのサーバーと直接やり取りします。</p>
-<p>Cloudflareのようなリバースプロキシを間に置くと、流れが変わります。</p>
-<p>利用者のブラウザはCloudflareとやり取りし、Cloudflareが後ろの本来のサーバーに取り次ぎます。</p>
-<p>後ろ側のサーバーは「オリジンサーバー」と呼ばれます。</p>
-<p>リバースプロキシとは、Webサーバーの前に立って、利用者からのリクエストをいったん受け取り、後ろのサーバーに転送するサーバーのことです。</p>
+<h2>1. Cloudflareとは<wbr>何か、<wbr>「CDN会社」ではなく<wbr>サイトの<wbr>前に<wbr>立つリバースプロキシ</h2>
+<p>Cloudflare, Inc.は、<wbr>2009年に<wbr>設立され、<wbr>2010年9月に<wbr>サービスを<wbr>開始した<wbr>アメリカの<wbr>企業です<wbr>（公式サイト <a href="https://www.cloudflare.com/ja-jp/">https://www.cloudflare.com/ja-jp/</a>）。</p>
+<p>日本では<wbr>「CDNを<wbr>提供する<wbr>会社」と<wbr>して<wbr>紹介される<wbr>ことが<wbr>多いのですが、<wbr>これは<wbr>Cloudflareの<wbr>一面でしか<wbr>ありません。</p>
+<p>Webサイトを<wbr>見る<wbr>ときの<wbr>通信には、<wbr>決まった<wbr>流れが<wbr>あります。</p>
+<p>通常は、<wbr>利用者の<wbr>ブラウザが<wbr>DNSに<wbr>問い合わせて<wbr>サーバーの<wbr>住所を<wbr>知り、<wbr>その<wbr>サーバーと<wbr>直接やり取りします。</p>
+<p>Cloudflareのような<wbr>リバースプロキシを<wbr>間に<wbr>置くと、<wbr>流れが<wbr>変わります。</p>
+<p>利用者の<wbr>ブラウザは<wbr>Cloudflareと<wbr>やり取りし、<wbr>Cloudflareが<wbr>後ろの<wbr>本来の<wbr>サーバーに<wbr>取り次ぎます。</p>
+<p>後ろ側の<wbr>サーバーは<wbr>「オリジンサーバー」と<wbr>呼ばれます。</p>
+<p>リバースプロキシとは、<wbr>Webサーバーの<wbr>前に<wbr>立って、<wbr>利用者からの<wbr>リクエストを<wbr>いったん<wbr>受け取り、<wbr>後ろの<wbr>サーバーに<wbr>転送する<wbr>サーバーの<wbr>ことです。</p>
 <blockquote><p>A reverse proxy is a server that sits in front of web servers and forwards client requests to those web servers.</p></blockquote>
-<blockquote><p>--- Cloudflare公式ドキュメント「Securely deliver applications with Cloudflare」より</p></blockquote>
-<p>すべての通信がこの1か所を通るため、通信を速くする仕組みも、攻撃から守る仕組みも、この同じ場所にまとめて足せます。</p>
-<p>CDNは、そこに足せる機能の一つにすぎません。</p>
-<p>Cloudflare自身は、企業のネットワーク、アプリケーション、利用者を単一のクラウドネットワークでつなぎ守る「コネクティビティクラウド」と、自社の事業を説明しています。</p>
-<h2>2. DNSを変えるだけで速く、安全になる仕組み（なぜ導入手順が1ステップで済むのか）</h2>
-<p>Cloudflareの導入が1ステップで済むと言われるのは、DNSの設定を変えるだけで、通信の通り道そのものをCloudflare側へ向けられるからです。</p>
-<p>DNSは、example.comのようなドメイン名を、サーバーのIPアドレス（数字で表した住所）に結びつける仕組みです。</p>
-<p>通常は、利用者のブラウザが受け取ったDNSの答えをもとに、目的のサーバーへ直接アクセスします。</p>
-<p>ところが、ドメインのネームサーバー（ドメイン名の問い合わせに答えるサーバー）をCloudflareのものに変えると、CloudflareのDNSは、問い合わせに対して自分のネットワークのIPアドレスを返します。</p>
-<p>その結果、利用者の通信は必ずCloudflareを通り、そこから後ろのオリジンサーバーへ届きます。</p>
-<p>だから、オリジンサーバー側に特別なソフトウエアを入れる必要はありません。</p>
-<p>サイトを登録し、プランを選び、ネームサーバーを変える。</p>
-<p>これだけで、キャッシュも防御も暗号化もまとめて有効になります。</p>
-<p>導入にかかる時間は、数分から10分程度と紹介されています。</p>
-<p>仕組みとしては、サーバーを触るのではなく、通信の入り口だけを付け替えていると考えると分かりやすいはずです。</p>
-<h2>3. 最初に押さえる5つの機能（CDN、WAF、DDoS対策、SSL/TLS、DNS）</h2>
-<p>Cloudflareを通る通信に対して使える機能は多くありますが、初学者がまず押さえるべきものは5つです。</p>
+<blockquote><p>--- Cloudflare公式ドキュメント<wbr>「Securely deliver applications with Cloudflare」より</p></blockquote>
+<p>すべての<wbr>通信が<wbr>この<wbr>1か<wbr>所を<wbr>通る<wbr>ため、<wbr>通信を<wbr>速く<wbr>する<wbr>仕組みも、<wbr>攻撃から<wbr>守る<wbr>仕組みも、<wbr>この<wbr>同じ<wbr>場所に<wbr>まとめて<wbr>足せます。</p>
+<p>CDNは、<wbr>そこに<wbr>足せる<wbr>機能の<wbr>一つに<wbr>すぎません。</p>
+<p>Cloudflare自身は、<wbr>企業の<wbr>ネットワーク、<wbr>アプリケーション、<wbr>利用者を<wbr>単一の<wbr>クラウドネットワークで<wbr>つなぎ守る<wbr>「コネクティビティクラウド」と、<wbr>自社の<wbr>事業を<wbr>説明しています。</p>
+<h2>2. DNSを<wbr>変えるだけで<wbr>速く、<wbr>安全に<wbr>なる<wbr>仕組み<wbr>（なぜ<wbr>導入手順が<wbr>1ステップで<wbr>済むのか）</h2>
+<p>Cloudflareの<wbr>導入が<wbr>1ステップで<wbr>済むと<wbr>言われるのは、<wbr>DNSの<wbr>設定を<wbr>変えるだけで、<wbr>通信の<wbr>通り道その<wbr>ものを<wbr>Cloudflare側へ<wbr>向けられるからです。</p>
+<p>DNSは、<wbr>example.comのような<wbr>ドメイン名を、<wbr>サーバーの<wbr>IPアドレス<wbr>（数字で<wbr>表した<wbr>住所）に<wbr>結びつける<wbr>仕組みです。</p>
+<p>通常は、<wbr>利用者の<wbr>ブラウザが<wbr>受け取った<wbr>DNSの<wbr>答えを<wbr>もとに、<wbr>目的の<wbr>サーバーへ<wbr>直接アクセスします。</p>
+<p>ところが、<wbr>ドメインの<wbr>ネームサーバー<wbr>（ドメイン名の<wbr>問い合わせに<wbr>答える<wbr>サーバー）を<wbr>Cloudflareの<wbr>ものに<wbr>変えると、<wbr>Cloudflareの<wbr>DNSは、<wbr>問い合わせに<wbr>対して<wbr>自分の<wbr>ネットワークの<wbr>IPアドレスを<wbr>返します。</p>
+<p>その<wbr>結果、<wbr>利用者の<wbr>通信は<wbr>必ず<wbr>Cloudflareを<wbr>通り、<wbr>そこから<wbr>後ろの<wbr>オリジンサーバーへ<wbr>届きます。</p>
+<p>だから、<wbr>オリジンサーバー側に<wbr>特別な<wbr>ソフトウエアを<wbr>入れる<wbr>必要は<wbr>ありません。</p>
+<p>サイトを<wbr>登録し、<wbr>プランを<wbr>選び、<wbr>ネームサーバーを<wbr>変える。</p>
+<p>これだけで、<wbr>キャッシュも<wbr>防御も<wbr>暗号化も<wbr>まとめて<wbr>有効に<wbr>なります。</p>
+<p>導入に<wbr>かかる<wbr>時間は、<wbr>数分から<wbr>10分程度と<wbr>紹介されています。</p>
+<p>仕組みと<wbr>しては、<wbr>サーバーを<wbr>触るのではなく、<wbr>通信の<wbr>入り口だけを<wbr>付け替えていると<wbr>考えると<wbr>分かりやすいはずです。</p>
+<h2>3. 最初に<wbr>押さえる<wbr>5つの<wbr>機能<wbr>（CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNS）</h2>
+<p>Cloudflareを<wbr>通る<wbr>通信に<wbr>対して<wbr>使える<wbr>機能は<wbr>多く<wbr>ありますが、<wbr>初学者が<wbr>まず<wbr>押さえるべき<wbr>ものは<wbr>5つです。</p>
 <ul>
-<li><strong>CDN</strong>（Content Delivery Network）：画像やCSSなどのファイルを世界各地の拠点にコピーして置き、利用者に最も近い拠点から配信する仕組みです。オリジンサーバーの負荷を減らし、表示を速くします。</li>
-<li><strong>WAF</strong>：Web Application Firewallの略で、Webアプリとインターネットの間に立つ盾です。あらかじめ用意されたルールに沿って、リクエストを検査し、望ましくない通信を遮断します。</li>
-<li><strong>DDoS対策</strong>：DDoSは、大量のアクセスを一斉に送りつけてサーバーを止める攻撃です。Cloudflareは、その通信を世界各地の拠点に分散させて吸収します。</li>
-<li><strong>SSL/TLS</strong>：通信を暗号化してHTTPS（暗号化された通信）にするための証明書を、無料で自動発行し、自動で更新します。</li>
-<li><strong>DNS</strong>：ドメイン名とIPアドレスを結びつけます。同社は、誰でも無料で使えるDNSサービス「1.1.1.1」も運営しています。</li>
+<li><strong>CDN</strong>（Content Delivery Network）<wbr>：画像や<wbr>CSSなどの<wbr>ファイルを<wbr>世界各地の<wbr>拠点に<wbr>コピーして<wbr>置き、<wbr>利用者に<wbr>最も<wbr>近い<wbr>拠点から<wbr>配信する<wbr>仕組みです。<wbr>オリジンサーバーの<wbr>負荷を<wbr>減らし、<wbr>表示を<wbr>速くします。</li>
+<li><strong>WAF</strong>：Web Application Firewallの<wbr>略で、<wbr>Webアプリと<wbr>インターネットの<wbr>間に<wbr>立つ盾です。<wbr>あらかじめ用意された<wbr>ルールに<wbr>沿って、<wbr>リクエストを<wbr>検査し、<wbr>望ましくない<wbr>通信を<wbr>遮断します。</li>
+<li><strong>DDoS対策</strong>：DDoSは、<wbr>大量の<wbr>アクセスを<wbr>一斉に<wbr>送りつけて<wbr>サーバーを<wbr>止める<wbr>攻撃です。<wbr>Cloudflareは、<wbr>その<wbr>通信を<wbr>世界各地の<wbr>拠点に<wbr>分散させて<wbr>吸収します。</li>
+<li><strong>SSL/TLS</strong>：通信を<wbr>暗号化して<wbr>HTTPS<wbr>（暗号化された<wbr>通信）に<wbr>する<wbr>ための<wbr>証明書を、<wbr>無料で<wbr>自動発行し、<wbr>自動で<wbr>更新します。</li>
+<li><strong>DNS</strong>：ドメイン名と<wbr>IPアドレスを<wbr>結びつけます。<wbr>同社は、<wbr>誰でも<wbr>無料で<wbr>使える<wbr>DNSサービス<wbr>「1.1.1.1」も<wbr>運営しています。</li>
 </ul>
-<p>これらは別々の製品というより、同じネットワークの上に載った機能です。</p>
-<p>以前は、CDNはCDN業者、WAFはWAF業者、SSL証明書は購入、DDoS対策は別契約、というように別々にそろえる必要がありました。</p>
-<p>Cloudflareでは、これらを1つの管理画面でまとめて扱えます。</p>
-<p>無料プランでも、CDN、WAF、DDoS対策、SSL証明書、DNSが含まれます。</p>
-<p>5つの言葉を別々に暗記するより、1つの通り道に備わった別々の設備として並べて覚えるほうが、全体像をつかみやすくなります。</p>
+<p>これらは<wbr>別々の<wbr>製品と<wbr>いうより、<wbr>同じ<wbr>ネットワークの<wbr>上に<wbr>載った<wbr>機能です。</p>
+<p>以前は、<wbr>CDNは<wbr>CDN業者、<wbr>WAFは<wbr>WAF業者、<wbr>SSL証明書は<wbr>購入、<wbr>DDoS対策は<wbr>別契約、と<wbr>いうように<wbr>別々に<wbr>そろえる<wbr>必要が<wbr>ありました。</p>
+<p>Cloudflareでは、<wbr>これらを<wbr>1つの<wbr>管理画面で<wbr>まとめて<wbr>扱えます。</p>
+<p>無料プランでも、<wbr>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL証明書、<wbr>DNSが<wbr>含まれます。</p>
+<p>5つの<wbr>言葉を<wbr>別々に<wbr>暗記するより、<wbr>1つの<wbr>通り道に<wbr>備わった<wbr>別々の<wbr>設備と<wbr>して<wbr>並べて<wbr>覚える<wbr>ほうが、<wbr>全体<wbr>像を<wbr>つかみやすくなります。</p>
 <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8065890671425926" data-ad-slot="7843285162" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
-<h2>4. どれだけ使われているか、全Webサイトの約27.6%、リバースプロキシ市場シェア85.8%という規模</h2>
+<h2>4. どれだけ<wbr>使われているか、<wbr>全Webサイトの<wbr>約27.6%、<wbr>リバースプロキシ市場シェア85.8%と<wbr>いう<wbr>規模</h2>
 <figure><img src="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png" alt="図: 上位サイトほどCloudflareのシェアが低い"></figure>
-<p>この構造の影響力は、利用の規模に表れています。</p>
-<p>Web技術の利用状況を調査するW3Techsによると、2026年10月18日時点で、Cloudflareは全Webサイトの27.6%でリバースプロキシとして使われています。</p>
-<p>リバースプロキシを使っていると分かるサイトだけに限ると、その85.8%がCloudflareです。</p>
-<p>27.6%と85.8%は、分母が違う数字です。</p>
-<p>前者はすべてのWebサイトに対する割合、後者はリバースプロキシを使っているサイトの中での割合を表します。</p>
-<p>Cloudflareのネットワークは、2026年4月の時点で125か国以上、330都市以上に広がり、1万3,000以上のネットワークと接続しています。</p>
-<p>外部と接続する回線の容量は、合計で毎秒500テラビット（500 Tbps）を超えました。</p>
-<p>同社の解説では、インターネットにつながる人口のおよそ95%から約50ミリ秒の距離にあると説明されています。</p>
-<p>1つの会社の障害が、多くのサイトに同時に影響しうる規模です。</p>
-<h2>5. 2026年の変化、AIエージェントやクローラーを仕分ける「関所」へ、非人間トラフィックの入口になる</h2>
+<p>この<wbr>構造の<wbr>影響力は、<wbr>利用の<wbr>規模に<wbr>表れています。</p>
+<p>Web技術の<wbr>利用状況を<wbr>調査する<wbr>W3Techsに<wbr>よると、<wbr>2026年10月18日時点で、<wbr>Cloudflareは<wbr>全Webサイトの<wbr>27.6%で<wbr>リバースプロキシと<wbr>して<wbr>使われています。</p>
+<p>リバースプロキシを<wbr>使っていると<wbr>分かる<wbr>サイトだけに<wbr>限ると、<wbr>その<wbr>85.8%が<wbr>Cloudflareです。</p>
+<p>27.6%と<wbr>85.8%は、<wbr>分母が<wbr>違う<wbr>数字です。</p>
+<p>前者は<wbr>すべての<wbr>Webサイトに<wbr>対する<wbr>割合、<wbr>後者は<wbr>リバースプロキシを<wbr>使っている<wbr>サイトの<wbr>中での<wbr>割合を<wbr>表します。</p>
+<p>Cloudflareの<wbr>ネットワークは、<wbr>2026年4月の<wbr>時点で<wbr>125か<wbr>国以上、<wbr>330都市以上に<wbr>広がり、<wbr>1万3,000以上の<wbr>ネットワークと<wbr>接続しています。</p>
+<p>外部と<wbr>接続する<wbr>回線の<wbr>容量は、<wbr>合計で<wbr>毎秒<wbr>500テラビット<wbr>（500 Tbps）を<wbr>超えました。</p>
+<p>同社の<wbr>解説では、<wbr>インターネットに<wbr>つながる<wbr>人口の<wbr>およそ95%から<wbr>約50ミリ秒の<wbr>距離に<wbr>あると<wbr>説明されています。</p>
+<p>1つの<wbr>会社の<wbr>障害が、<wbr>多くの<wbr>サイトに<wbr>同時に<wbr>影響しうる<wbr>規模です。</p>
+<h2>5. 2026年の<wbr>変化、<wbr>AIエージェントや<wbr>クローラーを<wbr>仕分ける<wbr>「関所」へ、<wbr>非人間トラフィックの<wbr>入口に<wbr>なる</h2>
 <figure><img src="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar1.png" alt="図: AI学習目的のクローラー要求は22%から52%へ増加"></figure>
-<p>Cloudflareは、Webサイトを速く、安全にする関所です。</p>
-<p>2025年から2026年にかけて、この関所に新しい役割が加わっています。</p>
-<p>人間以外のアクセスを仕分け、必要なら課金するという役割です。</p>
-<p>Cloudflareは2025年7月1日、AIクローラーを既定でブロックする方針に切り替えました。</p>
-<p>同社はこれを「Content Independence Day」と呼んでいます。</p>
-<p>許可する場合でも対価を求める仕組みとして、AIクローラーがコンテンツにアクセスするたびに料金を支払う「pay per crawl」を用意しました。</p>
-<p>HTTPの402という「支払いが必要」を表すステータスコードを使い、Cloudflareが決済の窓口も担います。</p>
-<p>この背景には、トラフィックの構成の変化があります。</p>
-<p>Cloudflareの2026年7月の報告では、インターネット上のトラフィックの半分超が人間以外になったとされています。</p>
+<p>Cloudflareは、<wbr>Webサイトを<wbr>速く、<wbr>安全に<wbr>する<wbr>関所です。</p>
+<p>2025年から<wbr>2026年に<wbr>かけて、<wbr>この<wbr>関所に<wbr>新しい<wbr>役割が<wbr>加わっています。</p>
+<p>人間以外の<wbr>アクセスを<wbr>仕分け、<wbr>必要なら<wbr>課金すると<wbr>いう<wbr>役割です。</p>
+<p>Cloudflareは<wbr>2025年7月1日、<wbr>AIクローラーを<wbr>既定で<wbr>ブロックする<wbr>方針に<wbr>切り<wbr>替えました。</p>
+<p>同社は<wbr>これを<wbr>「Content Independence Day」と<wbr>呼んでいます。</p>
+<p>許可する<wbr>場合でも<wbr>対価を<wbr>求める<wbr>仕組みと<wbr>して、<wbr>AIクローラーが<wbr>コンテンツに<wbr>アクセスする<wbr>たびに<wbr>料金を<wbr>支払う<wbr>「pay per crawl」を<wbr>用意しました。</p>
+<p>HTTPの<wbr>402と<wbr>いう<wbr>「支払いが<wbr>必要」を<wbr>表すステータスコードを<wbr>使い、<wbr>Cloudflareが<wbr>決済の<wbr>窓口も<wbr>担います。</p>
+<p>この<wbr>背景には、<wbr>トラフィックの<wbr>構成の<wbr>変化が<wbr>あります。</p>
+<p>Cloudflareの<wbr>2026年7月の<wbr>報告では、<wbr>インターネット上の<wbr>トラフィックの<wbr>半分超が<wbr>人間以外に<wbr>なったとされています。</p>
 <blockquote><p>more than 50% of traffic on the Internet is now non-human</p></blockquote>
-<blockquote><p>--- Cloudflare公式ブログ「building the business model for the agentic Internet」（2026年7月1日）より</p></blockquote>
-<p>AIエージェントとは、人間の代わりにWebページを取得したり、操作したりするソフトウェアのことです。</p>
-<p>同社の別の報告では、AIエージェントからの1日あたりのリクエストが1年で1,700%以上増え、同社が扱うリクエストは平均で毎秒1億1,500万件に達したとされています。</p>
-<p>クローラーの目的も変わりました。</p>
-<p>AI学習目的のリクエストは、2025年春の22%から2026年6月には52%へ増えています。</p>
-<p>関所の仕事は、キャッシュと防御だけではなくなります。</p>
-<p>相手が人間かどうかではなく、どのエージェントか、誰が許可したのか、何をしてよいのかを確かめる仕事です。</p>
-<p>通すか止めるか、いくら請求するかを決める入口になります。</p>
-<p>Cloudflareは2026年4月に「Agents Week」という発表週間を開き、エージェント向けの基盤づくりを進めています。</p>
-<p>すべての通信が1か所を通るという構造は、そのまま、人間以外のアクセスを仕分ける入口の位置でもあります。</p>
-<h2>6. まとめ、初学者がCloudflareから学べるWebインフラの基本</h2>
-<p>Cloudflareを学ぶ価値は、この会社のサービス名を覚えることではありません。</p>
-<p>DNSを変えると通信の通り道が変わること。</p>
-<p>通り道を1か所に集めると、速くする仕組みも守る仕組みも、同じ場所に足せること。</p>
-<p>CDN、WAF、DDoS対策、SSL/TLS、DNSという別々の言葉が、実は同じネットワークの上でつながっていること。</p>
-<p>この構造を一度つかむと、Webサイトの運用で出てくる用語が、ばらばらの暗記ではなく1枚の絵として見えてきます。</p>
-<p>関所は、いま人間以外のアクセスを仕分ける入口へと変わりつつあります。</p>
-<p>その変化を追うことは、これからのWebの形を考えることでもあります。</p>
-<p>まずは自分のブログで無料プランを試し、管理画面を眺めてみてください。</p>
-<p>速さや安全性がどこで効いているのかを自分のサイトで確かめると、理解が早くなります。</p>
-<p>すべての通信が1か所を通るということは、そこが止まれば後ろのサイトも見えなくなるということでもあります。</p>
-<p>便利さと、1か所に依存する危うさは、同じ構造から生じています。</p>
+<blockquote><p>--- Cloudflare公式ブログ<wbr>「building the business model for the agentic Internet」<wbr>（2026年7月1日）より</p></blockquote>
+<p>AIエージェントとは、<wbr>人間の<wbr>代わりに<wbr>Webページを<wbr>取得したり、<wbr>操作したりする<wbr>ソフトウェアの<wbr>ことです。</p>
+<p>同社の<wbr>別の<wbr>報告では、<wbr>AIエージェントからの<wbr>1日<wbr>あたりの<wbr>リクエストが<wbr>1年で<wbr>1,700%以上<wbr>増え、<wbr>同社が<wbr>扱うリクエストは<wbr>平均で<wbr>毎秒<wbr>1億1,500万件に<wbr>達したとされています。</p>
+<p>クローラーの<wbr>目的も<wbr>変わりました。</p>
+<p>AI学習目的の<wbr>リクエストは、<wbr>2025年春の<wbr>22%から<wbr>2026年6月には<wbr>52%へ<wbr>増えています。</p>
+<p>関所の<wbr>仕事は、<wbr>キャッシュと<wbr>防御だけではなくなります。</p>
+<p>相手が<wbr>人間か<wbr>どうかではなく、<wbr>どの<wbr>エージェントか、<wbr>誰が<wbr>許可したのか、<wbr>何を<wbr>して<wbr>よいのかを<wbr>確かめる<wbr>仕事です。</p>
+<p>通すか<wbr>止めるか、<wbr>いくら請求するかを<wbr>決める<wbr>入口に<wbr>なります。</p>
+<p>Cloudflareは<wbr>2026年4月に<wbr>「Agents Week」と<wbr>いう<wbr>発表週間を<wbr>開き、<wbr>エージェント向けの<wbr>基盤づくりを<wbr>進めています。</p>
+<p>すべての<wbr>通信が<wbr>1か所を<wbr>通ると<wbr>いう<wbr>構造は、<wbr>そのまま、<wbr>人間以外の<wbr>アクセスを<wbr>仕分ける<wbr>入口の<wbr>位置でもあります。</p>
+<h2>6. まとめ、<wbr>初学者が<wbr>Cloudflareから<wbr>学べる<wbr>Webインフラの<wbr>基本</h2>
+<p>Cloudflareを<wbr>学ぶ<wbr>価値は、<wbr>この<wbr>会社の<wbr>サービス名を<wbr>覚える<wbr>ことではありません。</p>
+<p>DNSを<wbr>変えると<wbr>通信の<wbr>通り道が<wbr>変わる<wbr>こと。</p>
+<p>通り道を<wbr>1か<wbr>所に<wbr>集めると、<wbr>速くする<wbr>仕組みも<wbr>守る<wbr>仕組みも、<wbr>同じ<wbr>場所に<wbr>足せる<wbr>こと。</p>
+<p>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNSと<wbr>いう<wbr>別々の<wbr>言葉が、<wbr>実は<wbr>同じ<wbr>ネットワークの<wbr>上で<wbr>つながっている<wbr>こと。</p>
+<p>この<wbr>構造を<wbr>一度つかむと、<wbr>Webサイトの<wbr>運用で<wbr>出てくる<wbr>用語が、<wbr>ばらばらの<wbr>暗記ではなく<wbr>1枚の<wbr>絵と<wbr>して<wbr>見えてきます。</p>
+<p>関所は、<wbr>いま人間以外の<wbr>アクセスを<wbr>仕分ける<wbr>入口へと<wbr>変わりつつあります。</p>
+<p>その<wbr>変化を<wbr>追う<wbr>ことは、<wbr>これからの<wbr>Webの<wbr>形を<wbr>考える<wbr>ことでもあります。</p>
+<p>まずは<wbr>自分の<wbr>ブログで<wbr>無料プランを<wbr>試し、<wbr>管理画面を<wbr>眺めてみてください。</p>
+<p>速さや<wbr>安全性が<wbr>どこで<wbr>効いているのかを<wbr>自分の<wbr>サイトで<wbr>確かめると、<wbr>理解が<wbr>早くなります。</p>
+<p>すべての<wbr>通信が<wbr>1か所を<wbr>通ると<wbr>いう<wbr>ことは、<wbr>そこが<wbr>止まれば<wbr>後ろの<wbr>サイトも<wbr>見えなくなると<wbr>いう<wbr>ことでもあります。</p>
+<p>便利さと、<wbr>1か<wbr>所に<wbr>依存する<wbr>危うさは、<wbr>同じ<wbr>構造から<wbr>生じています。</p>
 <h2>出典</h2>
 <ol>
-<li>Cloudflare公式ドキュメント「Securely deliver applications with Cloudflare」（リバースプロキシと通信の流れ、ネットワーク規模） - <a href="https://developers.cloudflare.com/reference-architecture/design-guides/secure-application-delivery/">https://developers.cloudflare.com/reference-architecture/design-guides/secure-application-delivery/</a></li>
-<li>Cloudflare公式ドキュメント「WAF concepts」（WAFの役割と検査の仕組み） - <a href="https://developers.cloudflare.com/waf/concepts/">https://developers.cloudflare.com/waf/concepts/</a></li>
-<li>Cloudflare公式ブログ「500 Tbps of capacity: 16 years of scaling our global network」（2026年4月10日、ネットワーク容量と拠点数） - <a href="https://blog.cloudflare.com/500-tbps-of-capacity/">https://blog.cloudflare.com/500-tbps-of-capacity/</a></li>
-<li>Cloudflare公式ブログ「Content Independence Day: no AI crawl without compensation!」（2025年7月1日、AIクローラーの既定ブロック方針） - <a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/">https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/</a></li>
-<li>Cloudflare公式ブログ「Introducing pay per crawl」（2025年7月1日、402を使った課金の仕組み） - <a href="https://blog.cloudflare.com/introducing-pay-per-crawl/">https://blog.cloudflare.com/introducing-pay-per-crawl/</a></li>
-<li>Cloudflare公式ブログ「building the business model for the agentic Internet」（2026年7月1日、非人間トラフィックとAI学習クローラーの比率） - <a href="https://blog.cloudflare.com/agentic-internet-bot-report/">https://blog.cloudflare.com/agentic-internet-bot-report/</a></li>
-<li>Cloudflare公式ブログ「The Internet has a second audience」（2026年9月30日、リクエスト数の推移とAIエージェントの増加） - <a href="https://blog.cloudflare.com/agentic-web/">https://blog.cloudflare.com/agentic-web/</a></li>
-<li>Cloudflare公式ブログ「Building the agentic cloud: everything we launched during Agents Week 2026」（2026年4月20日、Agents Week） - <a href="https://blog.cloudflare.com/agents-week-in-review/">https://blog.cloudflare.com/agents-week-in-review/</a></li>
-<li>W3Techs「Cloudflare usage statistics」（2026年10月18日時点の利用率とシェア） - <a href="https://w3techs.com/technologies/comparison/cn-cloudflare">https://w3techs.com/technologies/comparison/cn-cloudflare</a></li>
-<li>Wikipedia「Cloudflare」（沿革、コネクティビティクラウド、1.1.1.1） - <a href="https://ja.wikipedia.org/wiki/Cloudflare">https://ja.wikipedia.org/wiki/Cloudflare</a></li>
-<li>アクセリア「Cloudflareとは？仕組みや導入するメリット」（無料プランの機能、導入手順、依存の注意点） - <a href="https://www.accelia.net/column/beginners/6462/">https://www.accelia.net/column/beginners/6462/</a></li>
-<li>TechLabs「Cloudflareとは？初心者向けに無料でできること・料金・仕組みを解説」（5つの機能の整理、導入手順） - <a href="https://data-engineering.jp/cloudflare/">https://data-engineering.jp/cloudflare/</a></li>
+<li>Cloudflare公式ドキュメント<wbr>「Securely deliver applications with Cloudflare」<wbr>（リバースプロキシと<wbr>通信の<wbr>流れ、<wbr>ネットワーク規模）<wbr> - <a href="https://developers.cloudflare.com/reference-architecture/design-guides/secure-application-delivery/">https://developers.cloudflare.com/reference-architecture/design-guides/secure-application-delivery/</a></li>
+<li>Cloudflare公式ドキュメント<wbr>「WAF concepts」<wbr>（WAFの<wbr>役割と<wbr>検査の<wbr>仕組み）<wbr> - <a href="https://developers.cloudflare.com/waf/concepts/">https://developers.cloudflare.com/waf/concepts/</a></li>
+<li>Cloudflare公式ブログ<wbr>「500 Tbps of capacity: 16 years of scaling our global network」<wbr>（2026年4月10日、<wbr>ネットワーク容量と<wbr>拠点数）<wbr> - <a href="https://blog.cloudflare.com/500-tbps-of-capacity/">https://blog.cloudflare.com/500-tbps-of-capacity/</a></li>
+<li>Cloudflare公式ブログ<wbr>「Content Independence Day: no AI crawl without compensation!」<wbr>（2025年7月1日、<wbr>AIクローラーの<wbr>既定ブロック方針）<wbr> - <a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/">https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/</a></li>
+<li>Cloudflare公式ブログ<wbr>「Introducing pay per crawl」<wbr>（2025年7月1日、<wbr>402を<wbr>使った<wbr>課金の<wbr>仕組み）<wbr> - <a href="https://blog.cloudflare.com/introducing-pay-per-crawl/">https://blog.cloudflare.com/introducing-pay-per-crawl/</a></li>
+<li>Cloudflare公式ブログ<wbr>「building the business model for the agentic Internet」<wbr>（2026年7月1日、<wbr>非人間トラフィックと<wbr>AI学習クローラーの<wbr>比率）<wbr> - <a href="https://blog.cloudflare.com/agentic-internet-bot-report/">https://blog.cloudflare.com/agentic-internet-bot-report/</a></li>
+<li>Cloudflare公式ブログ<wbr>「The Internet has a second audience」<wbr>（2026年9月30日、<wbr>リクエスト数の<wbr>推移と<wbr>AIエージェントの<wbr>増加）<wbr> - <a href="https://blog.cloudflare.com/agentic-web/">https://blog.cloudflare.com/agentic-web/</a></li>
+<li>Cloudflare公式ブログ<wbr>「Building the agentic cloud: everything we launched during Agents Week 2026」<wbr>（2026年4月20日、<wbr>Agents Week）<wbr> - <a href="https://blog.cloudflare.com/agents-week-in-review/">https://blog.cloudflare.com/agents-week-in-review/</a></li>
+<li>W3Techs<wbr>「Cloudflare usage statistics」<wbr>（2026年10月18日時点の<wbr>利用率と<wbr>シェア）<wbr> - <a href="https://w3techs.com/technologies/comparison/cn-cloudflare">https://w3techs.com/technologies/comparison/cn-cloudflare</a></li>
+<li>Wikipedia<wbr>「Cloudflare」<wbr>（沿革、<wbr>コネクティビティクラウド、<wbr>1.1.1.1）<wbr> - <a href="https://ja.wikipedia.org/wiki/Cloudflare">https://ja.wikipedia.org/wiki/Cloudflare</a></li>
+<li>アクセリア<wbr>「Cloudflareとは？<wbr>仕組みや<wbr>導入する<wbr>メリット」<wbr>（無料プランの<wbr>機能、<wbr>導入手順、<wbr>依存の<wbr>注意点）<wbr> - <a href="https://www.accelia.net/column/beginners/6462/">https://www.accelia.net/column/beginners/6462/</a></li>
+<li>TechLabs<wbr>「Cloudflareとは？<wbr>初心者向けに<wbr>無料で<wbr>できる<wbr>こと・料金・<wbr>仕組みを<wbr>解説」<wbr>（5つの<wbr>機能の<wbr>整理、<wbr>導入手順）<wbr> - <a href="https://data-engineering.jp/cloudflare/">https://data-engineering.jp/cloudflare/</a></li>
 </ol>
-<blockquote><p>本記事は公開情報をもとにまとめたものです。最新の状況や詳しい内容は、出典元の一次情報をご確認ください。</p></blockquote>
+<blockquote><p>本記事は<wbr>公開情報を<wbr>もとに<wbr>まとめた<wbr>ものです。<wbr>最新の<wbr>状況や<wbr>詳しい<wbr>内容は、<wbr>出典元の<wbr>一次情報を<wbr>ご確認ください。</p></blockquote>
 </div>
 <div class="share"><span>シェア</span><a href="https://x.com/intent/post?text=Cloudflare%E3%81%A8%E3%81%AF&amp;url=https%3A%2F%2Fnotes.hibiki-tech.com%2Fposts%2F2026-10-18-request-08438325%2F" rel="noopener" target="_blank">X</a><a href="https://bsky.app/intent/compose?text=Cloudflare%E3%81%A8%E3%81%AF%20https%3A%2F%2Fnotes.hibiki-tech.com%2Fposts%2F2026-10-18-request-08438325%2F" rel="noopener" target="_blank">Bluesky</a></div>
 <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8065890671425926" data-ad-slot="2011152799" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>

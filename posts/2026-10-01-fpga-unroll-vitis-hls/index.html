@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../style.css?v=49977952">
+<link rel="stylesheet" href="../../style.css?v=c5604b9a">
 <meta property="og:image" content="https://notes.hibiki-tech.com/images/2026-10-01-fpga-unroll-hls-formula1.png">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8065890671425926" crossorigin="anonymous"></script>
@@ -32,135 +32,135 @@
 <header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark" aria-hidden="true"></span>Filed in Japan</a><div class="links"><a class="plain" href="../../about/">このサイトについて</a><a class="plain" href="https://x.com/Pochin_shachou" rel="me">X</a><a class="plain" href="https://note.com/pochin_shachou" rel="me">note</a><a class="plain" href="../../en/" hreflang="en" lang="en">English</a><a class="btn ghost" href="../../search/">検索</a></div></div></header>
 <main>
 <article class="narrow">
-<div class="post-head"><a class="back" href="../../">&larr; 記事一覧</a><div class="chips"><a class="tag" href="../../category/tech/">テクノロジー</a><time datetime="2026-10-01">2026年10月1日</time></div><h1>FPGAそのUNROLL、回路が爆発します：ソフトウェアエンジニアのためのVitis HLS</h1>
+<div class="post-head"><a class="back" href="../../">&larr; 記事一覧</a><div class="chips"><a class="tag" href="../../category/tech/">テクノロジー</a><time datetime="2026-10-01">2026年10月1日</time></div><h1 class="bx">FPGA<wbr>その<wbr>UNROLL、<wbr>回路が<wbr>爆発します<wbr>：ソフトウェアエンジニアの<wbr>ための<wbr>Vitis HLS</h1>
 </div>
 <div class="prose">
-<p>JavaScriptやPythonで書いたコードは、書いた順に実行されます。</p>
-<p>FPGAのHLS（高位合成）では、同じ感覚でCを書くと、書いた行がそのまま「回路」になります。</p>
-<p>その差が一番はっきり出るのが、UNROLLという指示です。</p>
-<p>コードと回路の対応を、ソフトウェアの頭のまま追えるように整理しました。</p>
+<p>JavaScriptや<wbr>Pythonで<wbr>書いた<wbr>コードは、<wbr>書いた順に<wbr>実行されます。</p>
+<p>FPGAの<wbr>HLS<wbr>（高位合成）では、<wbr>同じ<wbr>感覚で<wbr>Cを<wbr>書くと、<wbr>書いた<wbr>行が<wbr>そのまま<wbr>「回路」に<wbr>なります。</p>
+<p>その<wbr>差が<wbr>一番はっきり<wbr>出るのが、<wbr>UNROLLと<wbr>いう<wbr>指示です。</p>
+<p>コードと<wbr>回路の<wbr>対応を、<wbr>ソフトウェアの<wbr>頭の<wbr>まま<wbr>追えるように<wbr>整理しました。</p>
 <h2>要旨</h2>
 <ul>
-<li>HLSのUNROLLは「ループを速くする指示」ではなく「回路をコピーして並べる指示」である。</li>
-<li>展開数に比例して、FF・LUT・DSPが増える。</li>
-<li>展開内で外部依存のインデックスを引くとMUXが、除算を入れると除算器が、そのまま複製されて爆発する。</li>
-<li>ソフトウェア脳のままだとアンチパターンになる。回路の形を思い描いて書き換えるのがベストプラクティスになる。</li>
+<li>HLSの<wbr>UNROLLは<wbr>「ループを<wbr>速く<wbr>する<wbr>指示」ではなく<wbr>「回路を<wbr>コピーして<wbr>並べる<wbr>指示」である。</li>
+<li>展開数に<wbr>比例して、<wbr>FF・LUT・DSPが<wbr>増える。</li>
+<li>展開内で<wbr>外部依存の<wbr>インデックスを<wbr>引くと<wbr>MUXが、<wbr>除算を<wbr>入れると<wbr>除算器が、<wbr>そのまま<wbr>複製されて<wbr>爆発する。</li>
+<li>ソフトウェア脳の<wbr>ままだと<wbr>アンチパターンに<wbr>なる。<wbr>回路の<wbr>形を<wbr>思い描いて<wbr>書き換えるのが<wbr>ベストプラクティスに<wbr>なる。</li>
 </ul>
-<h2>1. ソフトウェア脳のままHLSを書くと何が起きるか</h2>
-<p>FPGAは、書き換え可能なデジタル回路のチップです。</p>
-<p>HLS（High-Level Synthesis、高位合成）は、CやC++のコードから、その回路を自動生成する技術です。</p>
-<p>Vitis HLSは、AMD（旧Xilinx）が提供するHLSツールです。</p>
+<h2>1. ソフトウェア脳の<wbr>まま<wbr>HLSを<wbr>書くと<wbr>何が<wbr>起きるか</h2>
+<p>FPGAは、<wbr>書き換え可能な<wbr>デジタル回路の<wbr>チップです。</p>
+<p>HLS<wbr>（High-Level Synthesis、<wbr>高位合成）は、<wbr>Cや<wbr>C++の<wbr>コードから、<wbr>その<wbr>回路を<wbr>自動生成する<wbr>技術です。</p>
+<p>Vitis HLSは、<wbr>AMD<wbr>（旧Xilinx）が<wbr>提供する<wbr>HLSツールです。</p>
 <p>公式サイト: <a href="https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-hls.html">https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-hls.html</a></p>
-<p>ソフトウェアでは、コードは「CPUが1命令ずつ実行する手順書」です。</p>
-<p>ループを回す回数が増えれば、時間が増えます。</p>
-<p>HLSでは、コードは「どんな回路を作るかの設計図」です。</p>
-<p>ループ本体は、デフォルトでは1つの回路を使い回して、時間をかけて繰り返し実行されます。</p>
-<p>つまり時間と面積（回路の大きさ）を交換する設計になっています。</p>
-<p>この交換レートを、プラグマ（#pragma HLS ...という指示行）で動かすのがHLSの本質です。</p>
-<p>UNROLLは、時間を削って面積を払う方向に、一気に振る指示です。</p>
-<h2>2. UNROLLは「回路のコピペ」：FF・LUT・DSPが展開数に比例して増える</h2>
-<p>次のコードを考えます。</p>
+<p>ソフトウェアでは、<wbr>コードは<wbr>「CPUが<wbr>1命令ずつ<wbr>実行する<wbr>手順書」です。</p>
+<p>ループを<wbr>回す回数が<wbr>増えれば、<wbr>時間が<wbr>増えます。</p>
+<p>HLSでは、<wbr>コードは<wbr>「どんな<wbr>回路を<wbr>作るかの<wbr>設計図」です。</p>
+<p>ループ本体は、<wbr>デフォルトでは<wbr>1つの<wbr>回路を<wbr>使い回して、<wbr>時間を<wbr>かけて<wbr>繰り返し実行されます。</p>
+<p>つまり<wbr>時間と<wbr>面積<wbr>（回路の<wbr>大きさ）を<wbr>交換する<wbr>設計に<wbr>なっています。</p>
+<p>この<wbr>交換レートを、<wbr>プラグマ<wbr>（#pragma HLS ...と<wbr>いう<wbr>指示行）<wbr>で<wbr>動かすのが<wbr>HLSの<wbr>本質です。</p>
+<p>UNROLLは、<wbr>時間を<wbr>削って<wbr>面積を<wbr>払う<wbr>方向に、<wbr>一気に<wbr>振る<wbr>指示です。</p>
+<h2>2. UNROLLは<wbr>「回路の<wbr>コピペ」<wbr>：FF・LUT・DSPが<wbr>展開数に<wbr>比例して<wbr>増える</h2>
+<p>次の<wbr>コードを<wbr>考えます。</p>
 <blockquote><p>for (int i = 0; i &lt; 8; i++) {</p></blockquote>
 <blockquote><p>#pragma HLS UNROLL</p></blockquote>
-<blockquote><p>y[i] = a[i] * b[i] + c[i];</p></blockquote>
+<blockquote><p>y<wbr>[i]<wbr> = a<wbr>[i]<wbr> * b<wbr>[i]<wbr> + c<wbr>[i]<wbr>;</p></blockquote>
 <blockquote><p>}</p></blockquote>
-<p>ソフトウェア感覚では「ループを8回まとめて回す」です。</p>
-<p>回路としては「乗算器と加算器を8組並べる」になります。</p>
-<p>ここで登場する部品を一言で定義します。</p>
-<h3>FF（フリップフロップ）</h3>
-<p>1ビットの値を記憶する回路です。変数やパイプラインの途中結果を保持します。</p>
-<h3>LUT（ルックアップテーブル）</h3>
-<p>任意の論理演算を表現できる小さな真理値表です。足し算や比較などの汎用ロジックは、LUTの組み合わせで作られます。</p>
+<p>ソフトウェア感覚では<wbr>「ループを<wbr>8回まとめて回す」です。</p>
+<p>回路と<wbr>しては<wbr>「乗算器と<wbr>加算器を<wbr>8組<wbr>並べる」に<wbr>なります。</p>
+<p>ここで<wbr>登場する<wbr>部品を<wbr>一言で<wbr>定義します。</p>
+<h3>FF<wbr>（フリップフロップ）</h3>
+<p>1ビットの<wbr>値を<wbr>記憶する<wbr>回路です。<wbr>変数や<wbr>パイプラインの<wbr>途中結果を<wbr>保持します。</p>
+<h3>LUT<wbr>（ルックアップテーブル）</h3>
+<p>任意の<wbr>論理演算を<wbr>表現できる<wbr>小さな<wbr>真理値表です。<wbr>足し算や<wbr>比較などの<wbr>汎用ロジックは、<wbr>LUTの<wbr>組み合わせで<wbr>作られます。</p>
 <h3>DSP</h3>
-<p>乗算や積和演算に特化した専用ブロックです。数は有限で、チップごとに上限があります。</p>
+<p>乗算や<wbr>積和演算に<wbr>特化した<wbr>専用ブロックです。<wbr>数は<wbr>有限で、<wbr>チップごとに<wbr>上限が<wbr>あります。</p>
 <figure><img src="https://notes.hibiki-tech.com/images/2026-10-01-fpga-unroll-hls-formula1.png" alt="ループ本体の回路が展開数ぶん複製される"></figure>
-<p>1回分の回路が必要とするFF・LUT・DSPを、展開数だけ掛けたものが総コストです。</p>
-<p>係数を8から64に上げれば、DSPは単純計算で8倍になります。</p>
-<p>チップのDSP上限を超えた時点で、合成はエラーになるか、別の部品で代用して遅くなります。</p>
-<p>ソフトウェアで言えば、`for`を8本のスレッドに割り振る話に近く、しかも「スレッド数ぶんのコア」を自分で買って並べる感覚です。</p>
-<h2>3. BRAM・URAMのポート数という壁：UNROLLしても速くならない理由</h2>
-<p>演算器を8組並べても、データが8個同時に届かなければ意味がありません。</p>
-<p>配列は、ふつうFPGA内蔵のメモリに置かれます。</p>
+<p>1回分の<wbr>回路が<wbr>必要と<wbr>する<wbr>FF・LUT・DSPを、<wbr>展開数だけ掛けた<wbr>ものが<wbr>総コストです。</p>
+<p>係数を<wbr>8から<wbr>64に<wbr>上げれば、<wbr>DSPは<wbr>単純計算で<wbr>8倍に<wbr>なります。</p>
+<p>チップの<wbr>DSP上限を<wbr>超えた<wbr>時点で、<wbr>合成は<wbr>エラーに<wbr>なるか、<wbr>別の<wbr>部品で<wbr>代用して<wbr>遅くなります。</p>
+<p>ソフトウェアで<wbr>言えば、<wbr>`for`を<wbr>8本の<wbr>スレッドに<wbr>割り振る<wbr>話に<wbr>近く、<wbr>しかも<wbr>「スレッド数ぶんの<wbr>コア」を<wbr>自分で<wbr>買って<wbr>並べる<wbr>感覚です。</p>
+<h2>3. BRAM・URAMの<wbr>ポート数と<wbr>いう<wbr>壁：UNROLLしても<wbr>速くならない<wbr>理由</h2>
+<p>演算器を<wbr>8組<wbr>並べても、<wbr>データが<wbr>8個同時に<wbr>届かなければ<wbr>意味が<wbr>ありません。</p>
+<p>配列は、<wbr>ふつう<wbr>FPGA内蔵の<wbr>メモリに<wbr>置かれます。</p>
 <h3>BRAM</h3>
-<p>FPGA内蔵のブロックメモリです。容量は数十Kbit単位で、同時に読み書きできるポートは通常2つです。</p>
+<p>FPGA内蔵の<wbr>ブロックメモリです。<wbr>容量は<wbr>数十Kbit単位で、<wbr>同時に<wbr>読み書きできる<wbr>ポートは<wbr>通常2つです。</p>
 <h3>URAM</h3>
-<p>UltraRAMと呼ばれる、より大容量のメモリです。BRAMと同様にポート数が少なく、同時アクセスに制約があります。</p>
-<p>8並列でa[i]を読みたいのに、ポートが2つしかなければ、1サイクルに読めるのは2個までです。</p>
-<p>その結果、ツールは読み出しを複数サイクルに分け、UNROLLしたのに速度が出ない状態になります。</p>
-<p>ソフトウェアで言えば、8本のスレッドが1つの共有変数をロックして取り合っている状態に近いです。</p>
-<p>演算器の数と、メモリのポート数は別々に決まります。</p>
-<p>UNROLLだけでなく、配列をどう配置するかをセットで考える必要があります。</p>
+<p>UltraRAMと<wbr>呼ばれる、<wbr>より<wbr>大容量の<wbr>メモリです。<wbr>BRAMと<wbr>同様に<wbr>ポート数が<wbr>少なく、<wbr>同時アクセスに<wbr>制約が<wbr>あります。</p>
+<p>8並列で<wbr>a<wbr>[i]を<wbr>読みたいのに、<wbr>ポートが<wbr>2つしかなければ、<wbr>1サイクルに<wbr>読めるのは<wbr>2個までです。</p>
+<p>その<wbr>結果、<wbr>ツールは<wbr>読み出しを<wbr>複数サイクルに<wbr>分け、<wbr>UNROLLしたのに<wbr>速度が<wbr>出ない<wbr>状態に<wbr>なります。</p>
+<p>ソフトウェアで<wbr>言えば、<wbr>8本の<wbr>スレッドが<wbr>1つの<wbr>共有変数を<wbr>ロックして<wbr>取り合っている<wbr>状態に<wbr>近いです。</p>
+<p>演算器の<wbr>数と、<wbr>メモリの<wbr>ポート数は<wbr>別々に<wbr>決まります。</p>
+<p>UNROLLだけでなく、<wbr>配列を<wbr>どう<wbr>配置するかを<wbr>セットで<wbr>考える<wbr>必要が<wbr>あります。</p>
 <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8065890671425926" data-ad-slot="7843285162" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
-<h2>4. アンチパターン①：外部依存のインデックスをUNROLL内のforで参照するとMUXが爆発する</h2>
-<p>ここから、もう一段難しい話に入ります。</p>
-<h3>MUX（マルチプレクサ）</h3>
-<p>複数の入力から1つを選んで出力する回路です。ソフトウェアの`switch`や配列の添字アクセスに対応します。</p>
-<p>次のコードは、ソフトウェアでは自然な書き方です。</p>
+<h2>4. アンチパターン①：外部依存の<wbr>インデックスを<wbr>UNROLL内の<wbr>forで<wbr>参照すると<wbr>MUXが<wbr>爆発する</h2>
+<p>ここから、<wbr>もう<wbr>一段<wbr>難しい<wbr>話に<wbr>入ります。</p>
+<h3>MUX<wbr>（マルチプレクサ）</h3>
+<p>複数の<wbr>入力から<wbr>1つを<wbr>選んで<wbr>出力する<wbr>回路です。<wbr>ソフトウェアの<wbr>`switch`や<wbr>配列の<wbr>添字アクセスに<wbr>対応します。</p>
+<p>次の<wbr>コードは、<wbr>ソフトウェアでは<wbr>自然な<wbr>書き方です。</p>
 <blockquote><p>for (int i = 0; i &lt; 8; i++) {</p></blockquote>
 <blockquote><p>#pragma HLS UNROLL</p></blockquote>
-<blockquote><p>y[i] = table[idx[i]];</p></blockquote>
+<blockquote><p>y<wbr>[i]<wbr> = table<wbr>[idx<wbr>[i]]<wbr>;</p></blockquote>
 <blockquote><p>}</p></blockquote>
-<p>idxは関数の引数など、実行時に決まる値です。</p>
-<p>tableが分割されていない大きな配列だと、idx[i]がどの要素を指すかは、回路には事前にわかりません。</p>
-<p>そのため、各iの読み出しごとに「全要素から1つを選ぶ」MUXが必要になります。</p>
-<p>要素数をN、展開数を8とすると、N対1のMUXが8個できます。</p>
-<p>Nが大きいほど、MUXは巨大になります。</p>
-<p>また、配列を分割してレジスタに展開した場合、MUXの入力が全要素に広がるため、配線も混雑します。</p>
-<p>これが「外部依存のインデックスで参照するとMUXが爆発する」の中身です。</p>
-<p>ソフトウェアでは、添字アクセスはほぼ定数コストです。</p>
-<p>回路では、添字が実行時に決まる場合、選択回路をまるごと作る必要があります。</p>
-<p>回避策は大きく2つあります。</p>
-<p>1つ目は、インデックスの範囲を回路側で絞ることです。たとえばアクセスを`i`に由来する定数オフセットだけに限定すれば、MUXは不要になります。</p>
-<p>2つ目は、ARRAY_PARTITIONで配列を分割し、各iが専用のメモリだけを読むようにデータ配置を設計し直すことです。</p>
-<h2>5. アンチパターン②：UNROLL内の除算・剰余が巨大な除算器を複製する</h2>
-<p>除算も、ソフトウェアでは足し算とほぼ同じ感覚で書けます。</p>
-<p>回路では、除算は乗算より大きく、遅い演算です。</p>
-<p>整数の除算器は、多数のLUTとFFを使い、結果が出るまで複数サイクルかかります。</p>
+<p>idxは<wbr>関数の<wbr>引数など、<wbr>実行時に<wbr>決まる<wbr>値です。</p>
+<p>tableが<wbr>分割されていない<wbr>大きな<wbr>配列だと、<wbr>idx<wbr>[i]が<wbr>どの<wbr>要素を<wbr>指すかは、<wbr>回路には<wbr>事前に<wbr>わかりません。</p>
+<p>その<wbr>ため、<wbr>各iの<wbr>読み出しごとに<wbr>「全要素から<wbr>1つを<wbr>選ぶ」<wbr>MUXが<wbr>必要に<wbr>なります。</p>
+<p>要素数を<wbr>N、<wbr>展開数を<wbr>8と<wbr>すると、<wbr>N対1の<wbr>MUXが<wbr>8個できます。</p>
+<p>Nが<wbr>大きい<wbr>ほど、<wbr>MUXは<wbr>巨大に<wbr>なります。</p>
+<p>また、<wbr>配列を<wbr>分割して<wbr>レジスタに<wbr>展開した<wbr>場合、<wbr>MUXの<wbr>入力が<wbr>全要素に<wbr>広がる<wbr>ため、<wbr>配線も<wbr>混雑します。</p>
+<p>これが<wbr>「外部依存の<wbr>インデックスで<wbr>参照すると<wbr>MUXが<wbr>爆発する」の<wbr>中身です。</p>
+<p>ソフトウェアでは、<wbr>添字アクセスは<wbr>ほぼ定数コストです。</p>
+<p>回路では、<wbr>添字が<wbr>実行時に<wbr>決まる<wbr>場合、<wbr>選択回路を<wbr>まる<wbr>ごと<wbr>作る<wbr>必要が<wbr>あります。</p>
+<p>回避策は<wbr>大きく<wbr>2つ<wbr>あります。</p>
+<p>1つ目は、<wbr>インデックスの<wbr>範囲を<wbr>回路側で<wbr>絞る<wbr>ことです。<wbr>たとえば<wbr>アクセスを<wbr>`i`に<wbr>由来する<wbr>定数オフセットだけに<wbr>限定すれば、<wbr>MUXは<wbr>不要に<wbr>なります。</p>
+<p>2つ目は、<wbr>ARRAY_PARTITIONで<wbr>配列を<wbr>分割し、<wbr>各iが<wbr>専用の<wbr>メモリだけを<wbr>読むように<wbr>データ配置を<wbr>設計し直す<wbr>ことです。</p>
+<h2>5. アンチパターン②：UNROLL内の<wbr>除算・剰余が<wbr>巨大な<wbr>除算器を<wbr>複製する</h2>
+<p>除算も、<wbr>ソフトウェアでは<wbr>足し算と<wbr>ほぼ<wbr>同じ<wbr>感覚で<wbr>書けます。</p>
+<p>回路では、<wbr>除算は<wbr>乗算より<wbr>大きく、<wbr>遅い<wbr>演算です。</p>
+<p>整数の<wbr>除算器は、<wbr>多数の<wbr>LUTと<wbr>FFを<wbr>使い、<wbr>結果が<wbr>出るまで<wbr>複数サイクルかかります。</p>
 <blockquote><p>for (int i = 0; i &lt; 8; i++) {</p></blockquote>
 <blockquote><p>#pragma HLS UNROLL</p></blockquote>
-<blockquote><p>y[i] = x[i] / d;</p></blockquote>
+<blockquote><p>y<wbr>[i]<wbr> = x<wbr>[i]<wbr> / d;</p></blockquote>
 <blockquote><p>}</p></blockquote>
-<p>dが変数なら、この8行は8個の除算器になります。</p>
-<p>1個でも重い除算器が、そのまま8個複製されます。</p>
-<p>回路が大きくなるだけでなく、除算器の遅延が長いと、動作クロックの上限まで下がることがあります。</p>
-<p>dが2のべき乗の定数なら、除算は右シフトになり、ほぼ配線だけで済みます。</p>
-<p>剰余も同様で、2のべき乗ならビットマスク（`x &amp; (d - 1)`）に置き換えられます。</p>
-<p>定数で割る場合は、ツールが乗算とシフトの組み合わせに置き換えてくれることもあります。</p>
-<p>ただし、それはdがコンパイル時に確定している場合の話です。</p>
-<p>ソフトウェアでは「割り算は少し遅い」程度の認識で済みます。</p>
-<p>HLSでは「割り算1個が、そのままチップ面積の何%か」という見積もりが要ります。</p>
-<h2>6. アンチパターンとベストプラクティスの比較</h2>
-<p>ここまでの内容を、書き方の対比で整理します。</p>
+<p>dが<wbr>変数なら、<wbr>この<wbr>8行は<wbr>8個の<wbr>除算器に<wbr>なります。</p>
+<p>1個でも<wbr>重い<wbr>除算器が、<wbr>そのまま<wbr>8個複製されます。</p>
+<p>回路が<wbr>大きくなるだけでなく、<wbr>除算器の<wbr>遅延が<wbr>長いと、<wbr>動作クロックの<wbr>上限まで<wbr>下がることが<wbr>あります。</p>
+<p>dが<wbr>2の<wbr>べき乗の<wbr>定数なら、<wbr>除算は<wbr>右シフトに<wbr>なり、<wbr>ほぼ配線だけで<wbr>済みます。</p>
+<p>剰余も<wbr>同様で、<wbr>2の<wbr>べき乗なら<wbr>ビットマスク<wbr>（`x &amp; (d - 1)`）に<wbr>置き換えられます。</p>
+<p>定数で<wbr>割る<wbr>場合は、<wbr>ツールが<wbr>乗算と<wbr>シフトの<wbr>組み合わせに<wbr>置き換えてくれる<wbr>ことも<wbr>あります。</p>
+<p>ただし、<wbr>それは<wbr>dが<wbr>コンパイル時に<wbr>確定している<wbr>場合の<wbr>話です。</p>
+<p>ソフトウェアでは<wbr>「割り算は<wbr>少し<wbr>遅い」<wbr>程度の<wbr>認識で<wbr>済みます。</p>
+<p>HLSでは<wbr>「割り算1個が、<wbr>そのまま<wbr>チップ面積の<wbr>何%か」と<wbr>いう<wbr>見積もりが<wbr>要ります。</p>
+<h2>6. アンチパターンと<wbr>ベストプラクティスの<wbr>比較</h2>
+<p>ここまでの<wbr>内容を、<wbr>書き方の<wbr>対比で<wbr>整理します。</p>
 <figure><img src="https://notes.hibiki-tech.com/images/2026-10-01-fpga-unroll-hls-table1.png" alt="アンチパターンとベストプラクティスの比較"></figure>
-<p>ベストプラクティスの共通点は、「展開する前に、複製されるものが何かを数える」ことです。</p>
-<p>複製されるのが演算器なら、DSPの数を数えます。</p>
-<p>複製されるのがMUXなら、入力数を数えます。</p>
-<p>複製されるのが除算器なら、定数化やシフト化で消せないかを先に考えます。</p>
-<p>また、UNROLLだけに頼らず、PIPELINEとの使い分けも重要です。</p>
-<p>PIPELINEは、ループ本体を段階（ステージ）に分け、前の反復の後半と次の反復の前半を重ねて実行する指示です。</p>
-<p>回路をコピーせず、1つの回路を使い回したまま、スループットを上げます。</p>
-<p>面積の増加が緩やかな分、まずPIPELINEで必要な速度が出るかを確認し、足りない分だけ部分展開（`factor`を指定）で補う順序が堅実です。</p>
-<h2>7. 回路をイメージしながら書くためのチェックリスト</h2>
-<p>UNROLLを書く前に、次の5点を確認します。</p>
+<p>ベストプラクティスの<wbr>共通点は、<wbr>「展開する<wbr>前に、<wbr>複製される<wbr>ものが<wbr>何かを<wbr>数える」<wbr>ことです。</p>
+<p>複製されるのが<wbr>演算器なら、<wbr>DSPの<wbr>数を<wbr>数えます。</p>
+<p>複製されるのが<wbr>MUXなら、<wbr>入力数を<wbr>数えます。</p>
+<p>複製されるのが<wbr>除算器なら、<wbr>定数化や<wbr>シフト化で<wbr>消せないかを<wbr>先に<wbr>考えます。</p>
+<p>また、<wbr>UNROLLだけに<wbr>頼らず、<wbr>PIPELINEとの<wbr>使い分けも<wbr>重要です。</p>
+<p>PIPELINEは、<wbr>ループ本体を<wbr>段階<wbr>（ステージ）に<wbr>分け、<wbr>前の<wbr>反復の<wbr>後半と<wbr>次の<wbr>反復の<wbr>前半を<wbr>重ねて<wbr>実行する<wbr>指示です。</p>
+<p>回路を<wbr>コピーせず、<wbr>1つの<wbr>回路を<wbr>使い回したまま、<wbr>スループットを<wbr>上げます。</p>
+<p>面積の<wbr>増加が<wbr>緩やかな<wbr>分、<wbr>まず<wbr>PIPELINEで<wbr>必要な<wbr>速度が<wbr>出るかを<wbr>確認し、<wbr>足りない<wbr>分だけ部分展開<wbr>（`factor`を<wbr>指定）で<wbr>補う<wbr>順序が<wbr>堅実です。</p>
+<h2>7. 回路を<wbr>イメージしながら<wbr>書く<wbr>ための<wbr>チェックリスト</h2>
+<p>UNROLLを<wbr>書く<wbr>前に、<wbr>次の<wbr>5点を<wbr>確認します。</p>
 <ul>
-<li>展開数をNとしたとき、複製される演算器（DSP・LUT）はN倍になってよいか。</li>
-<li>展開内で読む配列は、同時アクセス数に見合うポート数があるか（BRAM・URAMは通常2ポート）。</li>
-<li>配列の添字は、定数オフセットか、それとも実行時に決まる値か。後者ならMUXが入る。</li>
-<li>除算・剰余は、定数またはシフト・マスクに置き換えられないか。</li>
-<li>PIPELINEだけで目標の速度に届かないのか。届かないなら、部分展開で足りるか。</li>
+<li>展開数を<wbr>Nとした<wbr>とき、<wbr>複製される<wbr>演算器<wbr>（DSP・LUT）は<wbr>N倍に<wbr>なって<wbr>よいか。</li>
+<li>展開内で<wbr>読む<wbr>配列は、<wbr>同時アクセス数に<wbr>見合う<wbr>ポート数が<wbr>あるか<wbr>（BRAM・URAMは<wbr>通常2ポート）。</li>
+<li>配列の<wbr>添字は、<wbr>定数オフセットか、<wbr>それとも<wbr>実行時に<wbr>決まる<wbr>値か。<wbr>後者なら<wbr>MUXが<wbr>入る。</li>
+<li>除算・剰余は、<wbr>定数または<wbr>シフト・マスクに<wbr>置き換えられないか。</li>
+<li>PIPELINEだけで<wbr>目標の<wbr>速度に<wbr>届かないのか。<wbr>届かないなら、<wbr>部分展開で<wbr>足りるか。</li>
 </ul>
-<p>ツールが出す合成レポートで、LUT・FF・DSP・BRAMの使用量を見る習慣をつけると、回路のイメージが少しずつ育ちます。</p>
-<p>読んだ回路の大きさと、頭の中の想像がずれていたら、そこがソフトウェア脳のクセが出ている箇所です。</p>
-<p>ソフトウェアのループは、回すたびに時間を払います。</p>
-<p>HLSのUNROLLは、回す前に面積を払います。</p>
-<p>その払い先を、回路の形で思い描けるようになれば、「速くなるはずなのに爆発する」という失敗はずいぶん減ります。</p>
-<p>まずは小さな係数から展開して、合成レポートの数字を眺めるところから試してみてください。</p>
+<p>ツールが<wbr>出す合成レポートで、<wbr>LUT・FF・DSP・BRAMの<wbr>使用量を<wbr>見る<wbr>習慣を<wbr>つけると、<wbr>回路の<wbr>イメージが<wbr>少しずつ<wbr>育ちます。</p>
+<p>読んだ<wbr>回路の<wbr>大きさと、<wbr>頭の<wbr>中の<wbr>想像が<wbr>ずれていたら、<wbr>そこが<wbr>ソフトウェア脳の<wbr>クセが<wbr>出ている<wbr>箇所です。</p>
+<p>ソフトウェアの<wbr>ループは、<wbr>回すたびに<wbr>時間を<wbr>払います。</p>
+<p>HLSの<wbr>UNROLLは、<wbr>回す前に<wbr>面積を<wbr>払います。</p>
+<p>その<wbr>払い<wbr>先を、<wbr>回路の<wbr>形で<wbr>思い描けるようになれば、<wbr>「速くなるはずなのに<wbr>爆発する」と<wbr>いう<wbr>失敗は<wbr>ずいぶん<wbr>減ります。</p>
+<p>まずは<wbr>小さな<wbr>係数から<wbr>展開して、<wbr>合成レポートの<wbr>数字を<wbr>眺める<wbr>ところから<wbr>試してみてください。</p>
 <h2>出典</h2>
 <ol>
 <li>AMD Vitis HLS 製品ページ - <a href="https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-hls.html">https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-hls.html</a></li>
 <li>AMD Vitis High-Level Synthesis User Guide (UG1399) - <a href="https://docs.amd.com/r/en-US/ug1399-vitis-hls">https://docs.amd.com/r/en-US/ug1399-vitis-hls</a></li>
 </ol>
-<blockquote><p>本記事は情報提供を目的としており、実際の設計や投資判断は自己責任で行ってください。記載内容については、出典元の一次情報をご自身でもご確認ください。</p></blockquote>
+<blockquote><p>本記事は<wbr>情報提供を<wbr>目的と<wbr>しており、<wbr>実際の<wbr>設計や<wbr>投資判断は<wbr>自己責任で<wbr>行ってください。<wbr>記載内容に<wbr>ついては、<wbr>出典元の<wbr>一次情報を<wbr>ご自身でも<wbr>ご確認ください。</p></blockquote>
 </div>
 <div class="share"><span>シェア</span><a href="https://x.com/intent/post?text=FPGA%E3%81%9D%E3%81%AEUNROLL%E3%80%81%E5%9B%9E%E8%B7%AF%E3%81%8C%E7%88%86%E7%99%BA%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEVitis%20HLS&amp;url=https%3A%2F%2Fnotes.hibiki-tech.com%2Fposts%2F2026-10-01-fpga-unroll-vitis-hls%2F" rel="noopener" target="_blank">X</a><a href="https://bsky.app/intent/compose?text=FPGA%E3%81%9D%E3%81%AEUNROLL%E3%80%81%E5%9B%9E%E8%B7%AF%E3%81%8C%E7%88%86%E7%99%BA%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEVitis%20HLS%20https%3A%2F%2Fnotes.hibiki-tech.com%2Fposts%2F2026-10-01-fpga-unroll-vitis-hls%2F" rel="noopener" target="_blank">Bluesky</a></div>
 <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8065890671425926" data-ad-slot="2011152799" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
