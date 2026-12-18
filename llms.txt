@@ -12,6 +12,7 @@
 
 ## Articles
 
+- [Ashiro (7378 JP): UK asset manager's stake rose from 6.78% to 35.23%](https://notes.hibiki-tech.com/en/posts/2026-12-10-company-spotlight-7378/): A Tokyo Stock Exchange Growth Market legal-media company, read from its EDINET filings
 - [MODEC (6269 JP): guidance raised and a JPY 10bn buyback as all three businesses beat plan](https://notes.hibiki-tech.com/en/posts/2026-12-06-modec-6269-guidance-raise-buyback/): The upgrade is in US dollars, not a currency effect, and profit is growing faster than revenue
 - [SoftBank Group (9984 JP): net income up 4.3x, operating cash flow in the red](https://notes.hibiki-tech.com/en/posts/2026-11-29-company-spotlight-9984/): An investment company whose profit swings with the value of its holdings, read from its EDINET filings
 - [Toyota Motor (7203 JP): five-year shareholder returns rise from JPY 7tn to as much as JPY 14tn](https://notes.hibiki-tech.com/en/posts/2026-11-28-toyota-shareholder-return-doubling/): Profit growth was modest; the bigger number was the return plan, and its low end includes a JPY 3.7tn tender offer for Toyota Industries
@@ -41,6 +42,5 @@
 - [Nitto Boseki (3110 JP): operating profit up 4.3x in three years](https://notes.hibiki-tech.com/en/posts/2026-10-14-nittobo-3110-operating-profit-4x/): A Japanese glass-fiber maker, read straight from its EDINET filings
 - [JINS HOLDINGS (3046 JP): revenue up 14.4%, operating profit down 5.3%](https://notes.hibiki-tech.com/en/posts/2026-10-14-jins-3046-sales-up-profit-down/): Gross profit grew; SG&A grew faster, and overseas stores covered part of the gap
 - [Tobu Jujo (3297): what sits behind a 72.56% tender offer premium](https://notes.hibiki-tech.com/en/posts/2026-10-13-tobu-jujo-3297-katitas-tob/): A JPY 2,000 offer, the book value it is measured against, and four rounds of negotiation
-- [Fast Retailing (9983 JP): Europe and North America overtake Greater China](https://notes.hibiki-tech.com/en/posts/2026-10-11-fastretailing-9983-west-overtakes-china/): The profit engine moved west in FY2026, while net income guidance points to a slower year
 
-See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (39 articles).
+See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (40 articles).
