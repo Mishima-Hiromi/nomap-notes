@@ -12,6 +12,7 @@
 
 ## Articles
 
+- [Park24 (4666 JP) kept an unsupported framework running; privacy regulator issues guidance](https://notes.hibiki-tech.com/en/posts/2026-12-20-park24-times-data-leak-guidance/): A 6,790,306-record leak report and seven years of retained ID images sit behind guidance to two group companies
 - [Ashiro (7378 JP): UK asset manager's stake rose from 6.78% to 35.23%](https://notes.hibiki-tech.com/en/posts/2026-12-10-company-spotlight-7378/): A Tokyo Stock Exchange Growth Market legal-media company, read from its EDINET filings
 - [MODEC (6269 JP): guidance raised and a JPY 10bn buyback as all three businesses beat plan](https://notes.hibiki-tech.com/en/posts/2026-12-06-modec-6269-guidance-raise-buyback/): The upgrade is in US dollars, not a currency effect, and profit is growing faster than revenue
 - [SoftBank Group (9984 JP): net income up 4.3x, operating cash flow in the red](https://notes.hibiki-tech.com/en/posts/2026-11-29-company-spotlight-9984/): An investment company whose profit swings with the value of its holdings, read from its EDINET filings
@@ -41,6 +42,5 @@
 - [TOHO (9602 JP): operating profit down 24.8% as costs rose 19.8%](https://notes.hibiki-tech.com/en/posts/2026-10-15-toho-9602-interim-profit-down/): Revenue barely moved; the hit to profit came from expenses, not from the box office
 - [Nitto Boseki (3110 JP): operating profit up 4.3x in three years](https://notes.hibiki-tech.com/en/posts/2026-10-14-nittobo-3110-operating-profit-4x/): A Japanese glass-fiber maker, read straight from its EDINET filings
 - [JINS HOLDINGS (3046 JP): revenue up 14.4%, operating profit down 5.3%](https://notes.hibiki-tech.com/en/posts/2026-10-14-jins-3046-sales-up-profit-down/): Gross profit grew; SG&A grew faster, and overseas stores covered part of the gap
-- [Tobu Jujo (3297): what sits behind a 72.56% tender offer premium](https://notes.hibiki-tech.com/en/posts/2026-10-13-tobu-jujo-3297-katitas-tob/): A JPY 2,000 offer, the book value it is measured against, and four rounds of negotiation
 
-See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (40 articles).
+See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (41 articles).
