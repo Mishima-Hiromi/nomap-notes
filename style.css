@@ -82,7 +82,7 @@ img { max-width:100%; height:auto; display:block; }
   margin:16px 0 14px; }
 .post-head .sub { font-size:19px; color:var(--muted); margin:0 0 8px; }
 .post-head .chips a { color:var(--muted); }
-.prose { font:19px/1.75 var(--serif); padding:16px 0 8px; }
+.prose { font:19px/1.75 var(--serif); padding:16px 0 8px; overflow-wrap:anywhere; }
 .prose p { margin:0 0 1.15em; }
 .prose h2, .prose h3, .prose h4 { font-family:var(--sans); letter-spacing:-.015em; line-height:1.25; }
 .prose h2 { font-size:26px; margin:2.1em 0 .7em; padding-top:.9em; border-top:1px solid var(--rule); }
@@ -103,6 +103,13 @@ img { max-width:100%; height:auto; display:block; }
 .cta p { margin:0 0 16px; opacity:.92; font-size:15.5px; line-height:1.55; }
 .cta .btn { background:#fff; color:#b01d30; }
 
+.related { margin:44px 0 0; font-family:var(--sans); }
+.related h2 { margin:0 0 10px; font-size:13px; letter-spacing:.12em; color:var(--muted); font-weight:700; }
+.post-links { list-style:none; margin:0; padding:0; border-top:1px solid var(--rule); }
+.post-links a { display:block; padding:14px 0; border-bottom:1px solid var(--rule); color:var(--fg);
+  text-decoration:none; font-size:16px; font-weight:600; line-height:1.5; height:100%; box-sizing:border-box; }
+.post-links a:hover { color:var(--accent); }
+.post-links small { display:block; margin-top:2px; color:var(--muted); font-size:13px; font-weight:400; }
 footer.site { border-top:1px solid var(--rule); color:var(--muted); font-size:13.5px; padding:32px 0 48px; }
 footer.site .wrap { display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; }
 footer.site p { margin:0; max-width:60ch; }
@@ -150,3 +157,4 @@ footer.site a:hover { color:var(--fg); }
 .field-note { color:var(--muted); font-size:15px; line-height:1.7; margin:0 0 18px; max-width:640px; }
 .field-more { margin:14px 0 0; font-size:14px; }
 .field-more a { color:var(--fg); font-weight:700; }
+.picks .post-links { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 420px), 1fr)); column-gap:40px; }

@@ -6,7 +6,7 @@
 <title>FPGAそのUNROLL、回路が爆発します：ソフトウェアエンジニアのためのVitis HLS</title>
 <meta name="description" content="HLSのUNROLLは「ループを速くする指示」ではなく「回路をコピーして並べる指示」である。展開数に比例して、FF・LUT・DSPが増える。">
 <link rel="canonical" href="https://notes.hibiki-tech.com/posts/2026-10-01-fpga-unroll-vitis-hls/">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="robots" content="noindex,follow">
 <link rel="alternate" hreflang="ja" href="https://notes.hibiki-tech.com/posts/2026-10-01-fpga-unroll-vitis-hls/">
 <link rel="alternate" hreflang="x-default" href="https://notes.hibiki-tech.com/posts/2026-10-01-fpga-unroll-vitis-hls/">
 <meta property="og:site_name" content="Filed in Japan">
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../style.css?v=c5604b9a">
+<link rel="stylesheet" href="../../style.css?v=c637a264">
 <meta property="og:image" content="https://notes.hibiki-tech.com/images/2026-10-01-fpga-unroll-hls-formula1.png">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8065890671425926" crossorigin="anonymous"></script>
@@ -163,6 +163,13 @@
 <blockquote><p>本記事は<wbr>情報提供を<wbr>目的と<wbr>しており、<wbr>実際の<wbr>設計や<wbr>投資判断は<wbr>自己責任で<wbr>行ってください。<wbr>記載内容に<wbr>ついては、<wbr>出典元の<wbr>一次情報を<wbr>ご自身でも<wbr>ご確認ください。</p></blockquote>
 </div>
 <div class="share"><span>シェア</span><a href="https://x.com/intent/post?text=FPGA%E3%81%9D%E3%81%AEUNROLL%E3%80%81%E5%9B%9E%E8%B7%AF%E3%81%8C%E7%88%86%E7%99%BA%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEVitis%20HLS&amp;url=https%3A%2F%2Fnotes.hibiki-tech.com%2Fposts%2F2026-10-01-fpga-unroll-vitis-hls%2F" rel="noopener" target="_blank">X</a><a href="https://bsky.app/intent/compose?text=FPGA%E3%81%9D%E3%81%AEUNROLL%E3%80%81%E5%9B%9E%E8%B7%AF%E3%81%8C%E7%88%86%E7%99%BA%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEVitis%20HLS%20https%3A%2F%2Fnotes.hibiki-tech.com%2Fposts%2F2026-10-01-fpga-unroll-vitis-hls%2F" rel="noopener" target="_blank">Bluesky</a></div>
+<section class="related"><h2>あわせて読む</h2>
+<ul class="post-links">
+<li><a href="../../posts/2026-12-20-park24-times-data-leak-guidance/">【サポート終了後も<wbr>使用】パーク24、<wbr>個人情報保護委員会から<wbr>指導を<wbr>受けた<small>2026年12月20日・企業・決算</small></a></li>
+<li><a href="../../posts/2026-12-06-modec-6269-guidance-raise-buyback/">【全3事業で<wbr>想定超え】三井海洋開発、<wbr>上方修正と<wbr>100億円の<wbr>自己株取得を<wbr>決めた<small>2026年12月6日・企業・決算</small></a></li>
+<li><a href="../../posts/2026-11-28-toyota-shareholder-return-doubling/">【7兆円から<wbr>14兆円】トヨタ、<wbr>今後<wbr>5年の<wbr>株主還元を<wbr>最大で<wbr>倍に<wbr>増やす<small>2026年11月28日・企業・決算</small></a></li>
+</ul>
+</section>
 <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8065890671425926" data-ad-slot="2011152799" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
 <aside class="cta"><h4>続きはnoteでも</h4><p>コメント・スキ（いいね）はnote版でどうぞ。</p><a class="btn" href="https://note.com/pochin_shachou/n/n7aa97eb49f64">noteで読む</a></aside>
 </article>
