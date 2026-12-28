@@ -93,6 +93,8 @@ img { max-width:100%; height:auto; display:block; }
 .prose figure { margin:2em 0; background:#fff; border:1px solid var(--rule); border-radius:14px;
   padding:14px; box-shadow:var(--shadow); }
 .prose figure img { margin:0 auto; border-radius:6px; }
+.prose pre { margin:1.6em 0; padding:16px 18px; overflow-x:auto; border:1px solid var(--rule); border-radius:12px;
+  background:#fff; font:15px/1.65 ui-monospace,Consolas,Menlo,monospace; white-space:pre; word-break:normal; }
 .prose blockquote { margin:1.6em 0; padding:4px 0 4px 20px; border-left:3px solid var(--accent);
   color:var(--muted); font-style:italic; }
 
