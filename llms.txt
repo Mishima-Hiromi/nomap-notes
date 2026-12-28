@@ -12,6 +12,7 @@
 
 ## Articles
 
+- [Asahi Co., Ltd. (3333 JP): net income forecast cut 83.3%, but the JPY 50 dividend stays](https://notes.hibiki-tech.com/en/posts/2026-12-28-asahi-profit-cut-dividend-payout-ratio/): The full-year net income forecast falls to JPY 0.456bn while the annual dividend is unchanged, lifting the forecast payout ratio to about 285%
 - [Mitsui & Co. (8031 JP): share buyback ceiling raised to JPY 700bn, with every share to be cancelled](https://notes.hibiki-tech.com/en/posts/2026-12-23-mitsui-buyback-7000-oku-roe-target/): The JPY 700bn equals 7.8% of JPY 9.0tn shareholders' equity and sits alongside a target of ROE above 12%
 - [Park24 (4666 JP) kept an unsupported framework running; privacy regulator issues guidance](https://notes.hibiki-tech.com/en/posts/2026-12-20-park24-times-data-leak-guidance/): A 6,790,306-record leak report and seven years of retained ID images sit behind guidance to two group companies
 - [Ashiro (7378 JP): UK asset manager's stake rose from 6.78% to 35.23%](https://notes.hibiki-tech.com/en/posts/2026-12-10-company-spotlight-7378/): A Tokyo Stock Exchange Growth Market legal-media company, read from its EDINET filings
@@ -41,6 +42,5 @@
 - [Takashimaya (8233 JP): operating profit up 16.4%, net income down 24.5%](https://notes.hibiki-tech.com/en/posts/2026-10-17-takashimaya-8233-net-profit-down/): The two numbers parted company below ordinary profit, not in the stores
 - [Kakaku.com (2371 JP): the JPY 1 that moves a tender offer](https://notes.hibiki-tech.com/en/posts/2026-10-16-kakaku-2371-tob-one-yen/): How a one-yen bid increase shifts two conditions at once
 - [TOHO (9602 JP): operating profit down 24.8% as costs rose 19.8%](https://notes.hibiki-tech.com/en/posts/2026-10-15-toho-9602-interim-profit-down/): Revenue barely moved; the hit to profit came from expenses, not from the box office
-- [Nitto Boseki (3110 JP): operating profit up 4.3x in three years](https://notes.hibiki-tech.com/en/posts/2026-10-14-nittobo-3110-operating-profit-4x/): A Japanese glass-fiber maker, read straight from its EDINET filings
 
-See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (42 articles).
+See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (43 articles).
