@@ -16,29 +16,35 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0f1115">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="../../feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../style.css?v=95bcc99d">
+<link rel="stylesheet" href="../../style.css?v=429a3f87">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ4YKNLJJ1"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ4YKNLJJ1');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Jevってなんだ？？", "description": "Jevの「ハルシネーションしない」「型エラー0%」は型の保証であり、判断そのものが正しいという保証ではない唯一「信じるように設計された」数字である確信度は、公式ドキュメントで英語を基準に較正されていると明記されている", "inLanguage": "ja", "mainEntityOfPage": "https://notes.hibiki-tech.com/posts/2026-09-21-jev-typed-not-true/", "author": {"@type": "Organization", "name": "Filed in Japan", "url": "https://notes.hibiki-tech.com/"}, "publisher": {"@type": "Organization", "name": "Filed in Japan", "url": "https://notes.hibiki-tech.com/"}, "datePublished": "2026-09-21", "dateModified": "2026-09-21"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Jevってなんだ？？", "description": "Jevの「ハルシネーションしない」「型エラー0%」は型の保証であり、判断そのものが正しいという保証ではない唯一「信じるように設計された」数字である確信度は、公式ドキュメントで英語を基準に較正されていると明記されている", "inLanguage": "ja", "mainEntityOfPage": "https://notes.hibiki-tech.com/posts/2026-09-21-jev-typed-not-true/", "author": {"@type": "Organization", "name": "響煌", "alternateName": "HIBIKI", "url": "https://hibiki-tech.com/", "logo": {"@type": "ImageObject", "url": "https://hibiki-tech.com/icon-512.png"}}, "publisher": {"@type": "Organization", "name": "響煌", "alternateName": "HIBIKI", "url": "https://hibiki-tech.com/", "logo": {"@type": "ImageObject", "url": "https://hibiki-tech.com/icon-512.png"}}, "datePublished": "2026-09-21", "dateModified": "2026-09-21"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Filed in Japan", "item": "https://notes.hibiki-tech.com/"}, {"@type": "ListItem", "position": 2, "name": "テクノロジー", "item": "https://notes.hibiki-tech.com/category/tech/"}, {"@type": "ListItem", "position": 3, "name": "Jevってなんだ？？"}]}</script>
 </head>
 <body class="side-tech">
 <header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark" aria-hidden="true"></span>Filed in Japan</a><nav class="switch" aria-label="技術と経済"><a class="side-tech" href="../../category/tech/" aria-current="true">技術</a><a class="side-economy" href="../../economy/">経済</a></nav><div class="links"><a class="plain" href="../../about/">このサイトについて</a><a class="plain" href="https://x.com/hibiki_tech" rel="me">X</a><a class="plain" href="https://note.com/hibiki_tech" rel="me">note</a><a class="plain" href="../../en/" hreflang="en" lang="en">English</a><a class="btn ghost" href="../../search/">検索</a></div></div></header>
 <main>
 <article>
-<div class="post-head"><div class="narrow"><p class="crumbs"><a class="side-label" href="../../category/tech/">技術</a></p><h1 class="bx">Jevって<wbr>なんだ？？</h1>
-<div class="chips"><time datetime="2026-09-21">2026年9月21日</time></div></div></div>
-<div class="narrow post-body">
+<div class="post-head"><div class="wrap post-top"><div><p class="crumbs"><a class="side-label" href="../../category/tech/">技術</a></p><h1 class="bx">Jevって<wbr>なんだ？？</h1>
+<div class="chips"><time datetime="2026-09-21">2026年9月21日</time></div></div></div></div>
+<div class="wrap post-grid post-body">
+<div>
 <div class="prose">
 <p>「Jev」と<wbr>いう<wbr>名前を<wbr>この<wbr>数週間で<wbr>何度も<wbr>見かけた<wbr>人が<wbr>いるかもしれない。</p>
 <p>日本語でも<wbr>英語でも、<wbr>機能を<wbr>紹介する<wbr>記事は<wbr>すでに<wbr>いくつも<wbr>出ている。</p>
 <p>ここで<wbr>書きたいのは<wbr>その<wbr>二番煎じではない。</p>
 <p>Jevが<wbr>唯一<wbr>「信じてほしい」と<wbr>言っている<wbr>数字、<wbr>つまり<wbr>確信度<wbr>(Confidence)が、<wbr>日本語で<wbr>使う<wbr>ときに<wbr>どう<wbr>扱われるべきかを<wbr>公式ドキュメントから<wbr>確認する。</p>
-<h2>要旨</h2>
+<h2 id="s1">要旨</h2>
 <ul>
 <li>Jevの<wbr>「ハルシネーションしない」<wbr>「型エラー0%」は<wbr>型の<wbr>保証であり、<wbr>判断<wbr>その<wbr>ものが<wbr>正しいと<wbr>いう<wbr>保証ではない</li>
 <li>唯一<wbr>「信じるように<wbr>設計された」<wbr>数字である<wbr>確信度は、<wbr>公式ドキュメントで<wbr>英語を<wbr>基準に<wbr>較正されていると<wbr>明記されている</li>
@@ -46,7 +52,7 @@
 <li>日本語の<wbr>実務で<wbr>確信度を<wbr>そのまま<wbr>条件分岐に<wbr>使うのは、<wbr>較正されていない<wbr>数字を<wbr>業務判断に<wbr>変換する<wbr>ことに<wbr>等しい</li>
 <li>導入の<wbr>最小コストは、<wbr>自前の<wbr>正解データで<wbr>Jevの<wbr>判断との<wbr>一致率を<wbr>測る<wbr>こと</li>
 </ul>
-<h2>1. Jevが<wbr>売っている<wbr>もの<wbr>: 型付きの<wbr>判断と、<wbr>無料の<wbr>出力トークン</h2>
+<h2 id="s2">1. Jevが<wbr>売っている<wbr>もの<wbr>: 型付きの<wbr>判断と、<wbr>無料の<wbr>出力トークン</h2>
 <h3>TypeSafe AIとは</h3>
 <p>TypeSafe AIは、<wbr>ソフトウェアが<wbr>直接利用できる<wbr>高速で<wbr>構造化された<wbr>判断を<wbr>下すことに<wbr>特化した<wbr>新しい<wbr>クラスの<wbr>AIモデルを<wbr>開発する<wbr>企業。</p>
 <p>「機械ネイティブな<wbr>インテリジェンスインフラストラクチャ」の<wbr>構築を<wbr>掲げている。</p>
@@ -61,7 +67,7 @@
 <p>end-to-endの<wbr>応答は<wbr>70ミリ秒から<wbr>500ミリ秒で、<wbr>既存の<wbr>LLMが<wbr>3秒から<wbr>329秒かかるのに<wbr>対し<wbr>「40倍から<wbr>200倍速い」と<wbr>公式は<wbr>説明する。</p>
 <p>ワークフロー単位の<wbr>評価では<wbr>「193.6倍速く、<wbr>444.6倍安い」と<wbr>いう<wbr>数字も<wbr>出ているが、<wbr>これは<wbr>公式ブログ自身が<wbr>「実世界の<wbr>効果と<wbr>しては<wbr>高めの<wbr>部類」と<wbr>注記した<wbr>数字である<wbr>ことも<wbr>合わせて<wbr>書いておく。</p>
 <p>新しい<wbr>アーキテクチャに<wbr>加えて、<wbr>parallel samplerと<wbr>RLCD<wbr>（Reinforcement Learning for Calibrated Decisions、<wbr>較正された<wbr>判断の<wbr>ための<wbr>強化学習）と<wbr>いう<wbr>手法を<wbr>組み合わせていると<wbr>いう。</p>
-<h2>2. <wbr>「0%」は<wbr>何の<wbr>0%なのか</h2>
+<h2 id="s3">2. <wbr>「0%」は<wbr>何の<wbr>0%なのか</h2>
 <p>Jevを<wbr>紹介する<wbr>記事の<wbr>多くが<wbr>強調するのが、<wbr>型エラー0%、<wbr>ハルシネーション0%と<wbr>いう<wbr>数字。</p>
 <p>だが<wbr>この<wbr>0%は、<wbr>公式ブログ自身が<wbr>「数学的な<wbr>保証であり、<wbr>実測値ではない」と<wbr>明記している<wbr>数字でもある。</p>
 <p>型エラーが<wbr>0%と<wbr>いうのは、<wbr>Jevの<wbr>出力が<wbr>決められた<wbr>スキーマ<wbr>（型）から<wbr>外れないと<wbr>いう<wbr>保証。</p>
@@ -71,7 +77,7 @@
 <p>つまり<wbr>「ハルシネーションしない」と<wbr>いう<wbr>表現は、<wbr>事実と<wbr>異なる<wbr>ことを<wbr>言わないと<wbr>いう<wbr>意味ではなく、<wbr>決められた<wbr>型から<wbr>逸脱した<wbr>出力を<wbr>作らないと<wbr>いう<wbr>意味で<wbr>使われている。</p>
 <p>この<wbr>二つを<wbr>混同すると、<wbr>Jevの<wbr>出力を<wbr>無条件に<wbr>信頼していい<wbr>根拠だと<wbr>誤読する<wbr>ことになる。</p>
 <p>そこで<wbr>Jevが<wbr>「型の<wbr>正しさ」の<wbr>代わりに<wbr>用意しているのが、<wbr>出力ごとに<wbr>付く<wbr>確信度と<wbr>いう<wbr>数字に<wbr>なる。</p>
-<h2>3. 確信度は<wbr>英語で<wbr>較正されている</h2>
+<h2 id="s4">3. 確信度は<wbr>英語で<wbr>較正されている</h2>
 <p>公式ブログは、<wbr>Jevが<wbr>「あらゆる<wbr>出力に<wbr>確信度と<wbr>不確実性を<wbr>伴わせる」設計だと<wbr>説明している。</p>
 <blockquote><p>Always communicates confidence and uncertainty with every output. Calibrated: higher confidence means higher accuracy.</p></blockquote>
 <blockquote><p>--- TypeSafe AI公式ブログ<wbr>（<a href="https://typesafe.ai/blog/introducing-system-one-models-and-jev">https://typesafe.ai/blog/introducing-system-one-models-and-jev</a>）</p></blockquote>
@@ -91,7 +97,7 @@
 <p>日本語を<wbr>含む<wbr>CJK言語は<wbr>扱えるが、<wbr>英語と<wbr>同等には<wbr>扱えない。</p>
 <p>そして<wbr>非英語の<wbr>ワークロードで<wbr>Jevに<wbr>頼る<wbr>前には<wbr>自分の<wbr>コンテンツで<wbr>テストし、<wbr>ルーティングの<wbr>判断に<wbr>確信度を<wbr>使う<wbr>ときは<wbr>注意深く<wbr>見るように、と<wbr>公式自身が<wbr>読者に<wbr>求めている。</p>
 <p>確信度が<wbr>「高い<wbr>確信度は<wbr>高い<wbr>精度を<wbr>意味する」ように<wbr>較正されていると<wbr>しても、<wbr>それは<wbr>英語での<wbr>話であって、<wbr>日本語で<wbr>同じ<wbr>較正が<wbr>成り<wbr>立つとは<wbr>公式ドキュメントの<wbr>どこにも<wbr>書かれていない。</p>
-<h2>4. 日本語で<wbr>使うなら、<wbr>自分の<wbr>データで<wbr>一致率を<wbr>測るまでが<wbr>導入コスト</h2>
+<h2 id="s5">4. 日本語で<wbr>使うなら、<wbr>自分の<wbr>データで<wbr>一致率を<wbr>測るまでが<wbr>導入コスト</h2>
 <p>ここまでを<wbr>重ねると、<wbr>日本語の<wbr>実務で<wbr>Jevを<wbr>使う<wbr>ときに<wbr>何を<wbr>すべきかが<wbr>見えてくる。</p>
 <p>型エラー0%は、<wbr>出力の<wbr>形式が<wbr>壊れないと<wbr>いう<wbr>保証に<wbr>すぎない。</p>
 <p>ハルシネーション0%も<wbr>同じで、<wbr>判断の<wbr>中身が<wbr>正しいか<wbr>どうかとは<wbr>別の<wbr>話。</p>
@@ -104,7 +110,7 @@
 <p>この<wbr>記事を<wbr>読んで<wbr>「じゃあJevは<wbr>使えないのか」と<wbr>思う<wbr>必要は<wbr>ない。</p>
 <p>型が<wbr>保証する<wbr>範囲と、<wbr>確信度が<wbr>保証する<wbr>範囲を<wbr>分けて<wbr>考えれば、<wbr>Jevは<wbr>十分に<wbr>実務で<wbr>検討する<wbr>価値が<wbr>ある<wbr>道具に<wbr>なる。</p>
 <p>ただし日本語で<wbr>使うなら、<wbr>その<wbr>確信度を<wbr>鵜呑みに<wbr>する<wbr>前に、<wbr>自分の<wbr>手元で<wbr>一度だけ<wbr>答え合わせを<wbr>してほしい。</p>
-<h2>出典</h2>
+<h2 id="s6">出典</h2>
 <ol>
 <li>Introducing System One Models and Jev<wbr>（TypeSafe AI公式ブログ）<wbr> - <a href="https://typesafe.ai/blog/introducing-system-one-models-and-jev">https://typesafe.ai/blog/introducing-system-one-models-and-jev</a></li>
 <li>Models<wbr>（TypeSafe AI公式ドキュメント）<wbr> - <a href="https://docs.typesafe.ai/models">https://docs.typesafe.ai/models</a></li>
@@ -118,6 +124,8 @@
 <li><a href="../../posts/2026-10-18-request-08438325/">Cloudflareとは<small>2026年10月18日</small></a></li>
 </ul>
 </section>
+</div>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">目次</h2><ol><li><a href="#s1" class="bx">要旨</a></li><li><a href="#s2" class="bx">1. Jevが<wbr>売っている<wbr>もの<wbr>: 型付きの<wbr>判断と、<wbr>無料の<wbr>出力トークン</a></li><li><a href="#s3" class="bx">2. <wbr>「0%」は<wbr>何の<wbr>0%なのか</a></li><li><a href="#s4" class="bx">3. 確信度は<wbr>英語で<wbr>較正されている</a></li><li><a href="#s5" class="bx">4. 日本語で<wbr>使うなら、<wbr>自分の<wbr>データで<wbr>一致率を<wbr>測るまでが<wbr>導入コスト</a></li><li><a href="#s6" class="bx">出典</a></li></ol></nav>
 </div>
 </article>
 </main>

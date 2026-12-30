@@ -17,28 +17,34 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0f1115">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="../../feed.xml">
-<link rel="stylesheet" href="../../style.css?v=62bd79d3">
+<link rel="stylesheet" href="../../style.css?v=b8b3c500">
 <meta property="og:image" content="https://notes.hibiki-tech.com/en/images/2026-10-09-data-leak-roundup-thumb.png">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ4YKNLJJ1"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ4YKNLJJ1');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Three Japanese data breaches, read from the companies' own statements", "description": "Times Car, Citizen Watch and infoQ — what each disclosed, and what the three have in common", "inLanguage": "en", "mainEntityOfPage": "https://notes.hibiki-tech.com/en/posts/2026-10-09-data-leak-roundup/", "author": {"@type": "Organization", "name": "Filed in Japan", "url": "https://notes.hibiki-tech.com/en/"}, "publisher": {"@type": "Organization", "name": "Filed in Japan", "url": "https://notes.hibiki-tech.com/en/"}, "datePublished": "2026-10-09", "dateModified": "2026-10-09", "image": ["https://notes.hibiki-tech.com/en/images/2026-10-09-data-leak-roundup-thumb.png"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Three Japanese data breaches, read from the companies' own statements", "description": "Times Car, Citizen Watch and infoQ — what each disclosed, and what the three have in common", "inLanguage": "en", "mainEntityOfPage": "https://notes.hibiki-tech.com/en/posts/2026-10-09-data-leak-roundup/", "author": {"@type": "Organization", "name": "響煌", "alternateName": "HIBIKI", "url": "https://hibiki-tech.com/", "logo": {"@type": "ImageObject", "url": "https://hibiki-tech.com/icon-512.png"}}, "publisher": {"@type": "Organization", "name": "響煌", "alternateName": "HIBIKI", "url": "https://hibiki-tech.com/", "logo": {"@type": "ImageObject", "url": "https://hibiki-tech.com/icon-512.png"}}, "datePublished": "2026-10-09", "dateModified": "2026-10-09", "image": ["https://notes.hibiki-tech.com/en/images/2026-10-09-data-leak-roundup-thumb.png"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Filed in Japan", "item": "https://notes.hibiki-tech.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Technology", "item": "https://notes.hibiki-tech.com/en/category/technology/"}, {"@type": "ListItem", "position": 3, "name": "Three Japanese data breaches, read from the companies' own statements"}]}</script>
 </head>
 <body class="side-tech">
 <header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark" aria-hidden="true"></span>Filed in Japan</a><nav class="switch" aria-label="Technology or economy"><a class="side-tech" href="../../category/technology/" aria-current="true">Technology</a><a class="side-economy" href="../../economy/">Economy</a></nav><div class="links"><a class="plain" href="../../../" hreflang="ja" lang="ja">日本語</a><a class="plain" href="../../about/">About</a><a class="plain" href="https://x.com/hibiki_tech" rel="me">X</a><a class="btn ghost" href="../../search/">Search</a></div></div></header>
 <main>
 <article>
-<div class="post-head"><div class="narrow"><p class="crumbs"><a class="side-label" href="../../category/technology/">Technology</a></p><h1>Three Japanese data breaches, read from the companies&#x27; own statements</h1>
+<div class="post-head"><div class="wrap post-top"><div><p class="crumbs"><a class="side-label" href="../../category/technology/">Technology</a></p><h1>Three Japanese data breaches, read from the companies&#x27; own statements</h1>
 <p class="sub">Times Car, Citizen Watch and infoQ — what each disclosed, and what the three have in common</p>
-<div class="chips"><span class="chip">4666 JP</span><time datetime="2026-10-09">Oct 9, 2026</time><span>·</span><a href="https://notes.hibiki-tech.com/posts/2026-10-09-data-leak-roundup/" hreflang="ja" lang="ja">日本語版</a></div></div></div>
-<div class="narrow post-body">
+<div class="chips"><span class="chip">4666 JP</span><time datetime="2026-10-09">Oct 9, 2026</time><span>·</span><a href="https://notes.hibiki-tech.com/posts/2026-10-09-data-leak-roundup/" hreflang="ja" lang="ja">日本語版</a></div></div><img src="https://notes.hibiki-tech.com/en/images/2026-10-09-data-leak-roundup-thumb.png" alt="" width="1280" height="670"></div></div>
+<div class="wrap post-grid post-body">
+<div>
 <div class="prose">
 <p>News of personal data leaking out seems to arrive every day.</p>
 <p>Some say attackers now hold an overwhelming advantage in the age of AI, and that may have left you a little uneasy.</p>
 <p>So this time I compared three recent disclosures side by side, using only the primary sources each company published.</p>
 <p><em>About this series: each post reads Japanese primary disclosures — many of them published only in Japanese — and explains what they say for readers outside Japan.</em></p>
-<h2>Summary</h2>
+<h2 id="s1">Summary</h2>
 <ul>
 <li>None of the three says the cause was a sophisticated AI attack. All three came down to an everyday hole: a contractor's system, a software vulnerability, or unauthorized access to a web system.</li>
 <li>At Times Car, identity verification documents (driver's licence images and so on) were affected, about 1.6 million of them.</li>
@@ -46,12 +52,12 @@
 <li>At infoQ, a vulnerability in software the site was using was exploited, and up to 948,498 records were affected.</li>
 <li>The key to defence is taking stock of what sits outside the company (contractors, reused assets) and clearing out identity documents that were kept longer than needed (the author's view).</li>
 </ul>
-<h2>1. Why the leak news seems nonstop right now</h2>
+<h2 id="s2">1. Why the leak news seems nonstop right now</h2>
 <p>The three cases in this post were disclosed over roughly two weeks, from 25 September to 6 October 2026.</p>
 <p>For all of them I use only what can be confirmed in primary sources (each company's official announcement).</p>
 <p>I have not included information that exists only in press reports, or speculation about causes.</p>
 <p>Where a cause has not been disclosed, I say that it has not been disclosed.</p>
-<h2>2. Case 1: Times Car (about 1.6 million identity documents)</h2>
+<h2 id="s3">2. Case 1: Times Car (about 1.6 million identity documents)</h2>
 <h3>What the company does</h3>
 <p>Times Car is a car-sharing service operated by a group company of Park24.</p>
 <p>Park24 runs the "Times" parking lots and is listed on the Tokyo Stock Exchange. Website: <a href="https://www.park24.co.jp/">https://www.park24.co.jp/</a></p>
@@ -63,7 +69,7 @@
 <p>From the same day, it began contacting affected members individually by email.</p>
 <p>It says the detailed content for each member will be explained again, within about two weeks, based on the findings of an external specialist investigation.</p>
 <p>The body of the third report contains no description of the cause.</p>
-<h2>3. Case 2: Citizen Watch (via a contractor, about 100,000 people)</h2>
+<h2 id="s4">3. Case 2: Citizen Watch (via a contractor, about 100,000 people)</h2>
 <h3>What the company does</h3>
 <p>Citizen Watch makes watches under the Citizen brand and is listed on the Tokyo Stock Exchange. Website: <a href="https://www.citizen.co.jp/">https://www.citizen.co.jp/</a></p>
 <p>Scala Communications, where the leak originated, provides FAQ systems and similar services, and belongs to the Scala group.</p>
@@ -77,7 +83,7 @@
 <p>Inquiry data at up to five companies sharing the same server was affected, and the count is up to 713,126 inquiries. The same person may be counted more than once, and the number of individuals is still being confirmed.</p>
 <p>As preventive measures it cites stronger administrator authentication (including multi-factor authentication) and separation of environments.</p>
 <p>Citizen Watch plans to stop using the system in mid-October and to delete all stored data after the migration period.</p>
-<h2>4. Case 3: GMO Research &amp; AI "infoQ" (up to 948,498 records)</h2>
+<h2 id="s5">4. Case 3: GMO Research &amp; AI "infoQ" (up to 948,498 records)</h2>
 <h3>What the company does</h3>
 <p>GMO Research &amp; AI runs a market research and survey business and is listed on the Tokyo Stock Exchange. infoQ is the survey site it operates. Website: <a href="https://gmo-research.ai/">https://gmo-research.ai/</a></p>
 <h3>What happened</h3>
@@ -89,7 +95,7 @@
 <p>Points in 611 cases, worth a total of JPY 2,869,500, were exchanged for Amazon gift codes against the members' wishes.</p>
 <p>The company says it will compensate the full amount.</p>
 <p>It suspended point exchange on 3 October and stopped the service as well. Restarting is planned once safety has been confirmed.</p>
-<h2>5. What the three have in common</h2>
+<h2 id="s6">5. What the three have in common</h2>
 <p>I put the three disclosures into a single table.</p>
 <figure><img src="https://notes.hibiki-tech.com/en/images/2026-10-09-data-leak-roundup-table1.en.png" alt="Table: the three cases compared"></figure>
 <p>The entry points are all different.</p>
@@ -98,7 +104,7 @@
 <p>The other thing they share is that the size of the damage was set by how much data had been accumulated.</p>
 <p>At Times Car it was licence images; at infoQ, all of the members' personal information; at Citizen, what people had written in the inquiry field.</p>
 <p>Note that Times Car's cause is not described as of the third report, so I do not conclude anything about it here.</p>
-<h2>6. What defenders should do in the age of AI</h2>
+<h2 id="s7">6. What defenders should do in the age of AI</h2>
 <p>From here on, this is the author's view.</p>
 <p>Whether or not attackers use AI, these three cases show that the more entry points you have, the more holes you have.</p>
 <p>In Citizen Watch's case, its own systems were fine, yet one administration site at a contractor was broken into and the damage followed.</p>
@@ -111,7 +117,7 @@
 </ul>
 <p>If you do not accumulate it, the damage is smaller when it does leak.</p>
 <p>Citizen Watch's plan to delete all the data in the old system follows the same thinking.</p>
-<h2>7. What users can do</h2>
+<h2 id="s8">7. What users can do</h2>
 <p>This is also the author's view, and it overlaps with the warnings the companies themselves issued.</p>
 <ul>
 <li>Watch out for emails, SMS messages and calls that impersonate the companies. Do not open links or attachments.</li>
@@ -122,15 +128,15 @@
 <p>Closing an account does not necessarily delete your data straight away.</p>
 <p>In the Times Car case, it has been reported that information of members who had already left was also affected.</p>
 <p>If you are worried, check through each company's official contact point.</p>
-<h2>Why it matters for global investors</h2>
+<h2 id="s9">Why it matters for global investors</h2>
 <p>Japan's listed companies publish incident notices like these on their own websites, in Japanese, and they are not filings on EDINET — the regulator's disclosure system, Japan's counterpart to SEC EDGAR, where listed Japanese companies publish their annual securities reports. For a reader outside Japan, those notices are written in Japanese, so the useful read is the pattern rather than the individual headline: the entry point is often a contractor or a piece of software rather than the company's own core system, and the scale of the damage tracks how much customer data was retained. How a company handles notification, compensation and deletion is also a signal about its operational controls.</p>
-<h2>Closing</h2>
+<h2 id="s10">Closing</h2>
 <p>Feeling anxious every time you see the news is natural.</p>
 <p>But these three cases were less a set of exotic techniques than a set of basic holes lining up.</p>
 <p>That is exactly why small actions work: reviewing reused passwords, closing services you no longer use.</p>
 <p>Try just one thing today.</p>
 <p>The original Japanese version of this post: <a href="https://notes.hibiki-tech.com/posts/2026-10-09-data-leak-roundup/">https://notes.hibiki-tech.com/posts/2026-10-09-data-leak-roundup/</a></p>
-<h2>Sources</h2>
+<h2 id="s11">Sources</h2>
 <ol>
 <li>Park24, "Unauthorized access to the Times Car web system (third report)" - <a href="https://www.park24.co.jp/news/2026/09/20260929-1.html">https://www.park24.co.jp/news/2026/09/20260929-1.html</a></li>
 <li>Citizen Watch, "Possible leakage of customer information due to unauthorized access to a contractor" - <a href="https://www.citizen.co.jp/release/news/detail/2026/20261006.html">https://www.citizen.co.jp/release/news/detail/2026/20261006.html</a></li>
@@ -141,6 +147,8 @@
 <blockquote><p>This post is for information only and is not investment advice. Make your own investment decisions, and check the primary sources linked above. Figures are translated from Japanese disclosures; in case of any difference, the originals prevail.</p></blockquote>
 </div>
 <div class="share"><span>Share</span><a href="https://x.com/intent/post?text=Three%20Japanese%20data%20breaches%2C%20read%20from%20the%20companies%27%20own%20statements&amp;url=https%3A%2F%2Fnotes.hibiki-tech.com%2Fen%2Fposts%2F2026-10-09-data-leak-roundup%2F" rel="noopener" target="_blank">X</a><a href="https://bsky.app/intent/compose?text=Three%20Japanese%20data%20breaches%2C%20read%20from%20the%20companies%27%20own%20statements%20https%3A%2F%2Fnotes.hibiki-tech.com%2Fen%2Fposts%2F2026-10-09-data-leak-roundup%2F" rel="noopener" target="_blank">Bluesky</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fnotes.hibiki-tech.com%2Fen%2Fposts%2F2026-10-09-data-leak-roundup%2F" rel="noopener" target="_blank">LinkedIn</a></div>
+</div>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Contents</h2><ol><li><a href="#s1" class="bx">Summary</a></li><li><a href="#s2" class="bx">1. Why the leak news seems nonstop right now</a></li><li><a href="#s3" class="bx">2. Case 1: Times Car (about 1.6 million identity documents)</a></li><li><a href="#s4" class="bx">3. Case 2: Citizen Watch (via a contractor, about 100,000 people)</a></li><li><a href="#s5" class="bx">4. Case 3: GMO Research &amp; AI "infoQ" (up to 948,498 records)</a></li><li><a href="#s6" class="bx">5. What the three have in common</a></li><li><a href="#s7" class="bx">6. What defenders should do in the age of AI</a></li><li><a href="#s8" class="bx">7. What users can do</a></li><li><a href="#s9" class="bx">Why it matters for global investors</a></li><li><a href="#s10" class="bx">Closing</a></li><li><a href="#s11" class="bx">Sources</a></li></ol></nav>
 </div>
 </article>
 </main>

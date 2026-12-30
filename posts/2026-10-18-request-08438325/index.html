@@ -16,37 +16,43 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0f1115">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="../../feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../style.css?v=95bcc99d">
+<link rel="stylesheet" href="../../style.css?v=429a3f87">
 <meta property="og:image" content="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ4YKNLJJ1"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ4YKNLJJ1');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cloudflareとは", "description": "Cloudflareの本質は「サイトを速くするCDN」ではなく、DNSを書き換えるだけでWebサイトの全通信が通過するリバースプロキシ（インターネットの関所）である。学ぶ価値は、CDN、WAF、DDoS対策、SSL/TLS、DNSという別々に見える技術が1社のネットワークに束ねら", "inLanguage": "ja", "mainEntityOfPage": "https://notes.hibiki-tech.com/posts/2026-10-18-request-08438325/", "author": {"@type": "Organization", "name": "Filed in Japan", "url": "https://notes.hibiki-tech.com/"}, "publisher": {"@type": "Organization", "name": "Filed in Japan", "url": "https://notes.hibiki-tech.com/"}, "datePublished": "2026-10-18", "dateModified": "2026-10-18", "image": ["https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cloudflareとは", "description": "Cloudflareの本質は「サイトを速くするCDN」ではなく、DNSを書き換えるだけでWebサイトの全通信が通過するリバースプロキシ（インターネットの関所）である。学ぶ価値は、CDN、WAF、DDoS対策、SSL/TLS、DNSという別々に見える技術が1社のネットワークに束ねら", "inLanguage": "ja", "mainEntityOfPage": "https://notes.hibiki-tech.com/posts/2026-10-18-request-08438325/", "author": {"@type": "Organization", "name": "響煌", "alternateName": "HIBIKI", "url": "https://hibiki-tech.com/", "logo": {"@type": "ImageObject", "url": "https://hibiki-tech.com/icon-512.png"}}, "publisher": {"@type": "Organization", "name": "響煌", "alternateName": "HIBIKI", "url": "https://hibiki-tech.com/", "logo": {"@type": "ImageObject", "url": "https://hibiki-tech.com/icon-512.png"}}, "datePublished": "2026-10-18", "dateModified": "2026-10-18", "image": ["https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Filed in Japan", "item": "https://notes.hibiki-tech.com/"}, {"@type": "ListItem", "position": 2, "name": "テクノロジー", "item": "https://notes.hibiki-tech.com/category/tech/"}, {"@type": "ListItem", "position": 3, "name": "Cloudflareとは"}]}</script>
 </head>
 <body class="side-tech">
 <header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark" aria-hidden="true"></span>Filed in Japan</a><nav class="switch" aria-label="技術と経済"><a class="side-tech" href="../../category/tech/" aria-current="true">技術</a><a class="side-economy" href="../../economy/">経済</a></nav><div class="links"><a class="plain" href="../../about/">このサイトについて</a><a class="plain" href="https://x.com/hibiki_tech" rel="me">X</a><a class="plain" href="https://note.com/hibiki_tech" rel="me">note</a><a class="plain" href="../../en/" hreflang="en" lang="en">English</a><a class="btn ghost" href="../../search/">検索</a></div></div></header>
 <main>
 <article>
-<div class="post-head"><div class="narrow"><p class="crumbs"><a class="side-label" href="../../category/tech/">技術</a></p><h1 class="bx">Cloudflareとは</h1>
-<div class="chips"><time datetime="2026-10-18">2026年10月18日</time></div></div></div>
-<div class="narrow post-body">
+<div class="post-head"><div class="wrap post-top"><div><p class="crumbs"><a class="side-label" href="../../category/tech/">技術</a></p><h1 class="bx">Cloudflareとは</h1>
+<div class="chips"><time datetime="2026-10-18">2026年10月18日</time></div></div><img src="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png" alt="" width="1280" height="670"></div></div>
+<div class="wrap post-grid post-body">
+<div>
 <div class="prose">
 <p>個人ブログを<wbr>運営していると、<wbr>サイトを<wbr>速くする<wbr>ために<wbr>「Cloudflareを<wbr>入れると<wbr>いい」と<wbr>聞く<wbr>ことが<wbr>あります。</p>
 <p>ただ、<wbr>Cloudflareが<wbr>何を<wbr>している<wbr>会社なのかと<wbr>問われると、<wbr>すぐには<wbr>答えられないかもしれません。</p>
 <p>Cloudflareは、<wbr>あなたの<wbr>サイトの<wbr>前に<wbr>立って、<wbr>すべての<wbr>通信を<wbr>いったん<wbr>受け止める<wbr>関所のような<wbr>存在です。</p>
 <p>この<wbr>記事では、<wbr>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNSと<wbr>いう<wbr>言葉の<wbr>関係を、<wbr>順番にかみ砕いて<wbr>整理します。</p>
-<h2>要旨</h2>
+<h2 id="s1">要旨</h2>
 <ul>
 <li>Cloudflareの<wbr>本質は<wbr>「サイトを<wbr>速く<wbr>する<wbr>CDN」ではなく、<wbr>DNSを<wbr>書き換えるだけで<wbr>Webサイトの<wbr>全通信が<wbr>通過する<wbr>リバースプロキシ<wbr>（インターネットの<wbr>関所）である。</li>
 <li>学ぶ<wbr>価値は、<wbr>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNSと<wbr>いう<wbr>別々に<wbr>見える<wbr>技術が<wbr>1社の<wbr>ネットワークに<wbr>束ねられている<wbr>構造を<wbr>一望できる<wbr>点に<wbr>ある。</li>
 <li>全Webサイトの<wbr>約27.6%が<wbr>リバースプロキシと<wbr>して<wbr>使い、<wbr>リバースプロキシ市場では<wbr>85.8%の<wbr>シェアを<wbr>持つ。</li>
 <li>2026年、<wbr>その<wbr>関所は<wbr>AIエージェントや<wbr>クローラーと<wbr>いう<wbr>人間以外の<wbr>トラフィックを<wbr>仕分け、<wbr>課金する<wbr>入口へと<wbr>役割を<wbr>変えつつある。</li>
 </ul>
-<h2>1. Cloudflareとは<wbr>何か、<wbr>「CDN会社」ではなく<wbr>サイトの<wbr>前に<wbr>立つリバースプロキシ</h2>
+<h2 id="s2">1. Cloudflareとは<wbr>何か、<wbr>「CDN会社」ではなく<wbr>サイトの<wbr>前に<wbr>立つリバースプロキシ</h2>
 <p>Cloudflare, Inc.は、<wbr>2009年に<wbr>設立され、<wbr>2010年9月に<wbr>サービスを<wbr>開始した<wbr>アメリカの<wbr>企業です<wbr>（公式サイト <a href="https://www.cloudflare.com/ja-jp/">https://www.cloudflare.com/ja-jp/</a>）。</p>
 <p>日本では<wbr>「CDNを<wbr>提供する<wbr>会社」と<wbr>して<wbr>紹介される<wbr>ことが<wbr>多いのですが、<wbr>これは<wbr>Cloudflareの<wbr>一面でしか<wbr>ありません。</p>
 <p>Webサイトを<wbr>見る<wbr>ときの<wbr>通信には、<wbr>決まった<wbr>流れが<wbr>あります。</p>
@@ -60,7 +66,7 @@
 <p>すべての<wbr>通信が<wbr>この<wbr>1か<wbr>所を<wbr>通る<wbr>ため、<wbr>通信を<wbr>速く<wbr>する<wbr>仕組みも、<wbr>攻撃から<wbr>守る<wbr>仕組みも、<wbr>この<wbr>同じ<wbr>場所に<wbr>まとめて<wbr>足せます。</p>
 <p>CDNは、<wbr>そこに<wbr>足せる<wbr>機能の<wbr>一つに<wbr>すぎません。</p>
 <p>Cloudflare自身は、<wbr>企業の<wbr>ネットワーク、<wbr>アプリケーション、<wbr>利用者を<wbr>単一の<wbr>クラウドネットワークで<wbr>つなぎ守る<wbr>「コネクティビティクラウド」と、<wbr>自社の<wbr>事業を<wbr>説明しています。</p>
-<h2>2. DNSを<wbr>変えるだけで<wbr>速く、<wbr>安全に<wbr>なる<wbr>仕組み<wbr>（なぜ<wbr>導入手順が<wbr>1ステップで<wbr>済むのか）</h2>
+<h2 id="s3">2. DNSを<wbr>変えるだけで<wbr>速く、<wbr>安全に<wbr>なる<wbr>仕組み<wbr>（なぜ<wbr>導入手順が<wbr>1ステップで<wbr>済むのか）</h2>
 <p>Cloudflareの<wbr>導入が<wbr>1ステップで<wbr>済むと<wbr>言われるのは、<wbr>DNSの<wbr>設定を<wbr>変えるだけで、<wbr>通信の<wbr>通り道その<wbr>ものを<wbr>Cloudflare側へ<wbr>向けられるからです。</p>
 <p>DNSは、<wbr>example.comのような<wbr>ドメイン名を、<wbr>サーバーの<wbr>IPアドレス<wbr>（数字で<wbr>表した<wbr>住所）に<wbr>結びつける<wbr>仕組みです。</p>
 <p>通常は、<wbr>利用者の<wbr>ブラウザが<wbr>受け取った<wbr>DNSの<wbr>答えを<wbr>もとに、<wbr>目的の<wbr>サーバーへ<wbr>直接アクセスします。</p>
@@ -71,7 +77,7 @@
 <p>これだけで、<wbr>キャッシュも<wbr>防御も<wbr>暗号化も<wbr>まとめて<wbr>有効に<wbr>なります。</p>
 <p>導入に<wbr>かかる<wbr>時間は、<wbr>数分から<wbr>10分程度と<wbr>紹介されています。</p>
 <p>仕組みと<wbr>しては、<wbr>サーバーを<wbr>触るのではなく、<wbr>通信の<wbr>入り口だけを<wbr>付け替えていると<wbr>考えると<wbr>分かりやすいはずです。</p>
-<h2>3. 最初に<wbr>押さえる<wbr>5つの<wbr>機能<wbr>（CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNS）</h2>
+<h2 id="s4">3. 最初に<wbr>押さえる<wbr>5つの<wbr>機能<wbr>（CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNS）</h2>
 <p>Cloudflareを<wbr>通る<wbr>通信に<wbr>対して<wbr>使える<wbr>機能は<wbr>多く<wbr>ありますが、<wbr>初学者が<wbr>まず<wbr>押さえるべき<wbr>ものは<wbr>5つです。</p>
 <ul>
 <li><strong>CDN</strong>（Content Delivery Network）：画像や<wbr>CSSなどの<wbr>ファイルを<wbr>世界各地の<wbr>拠点に<wbr>コピーして<wbr>置き、<wbr>利用者に<wbr>最も<wbr>近い<wbr>拠点から<wbr>配信する<wbr>仕組みです。<wbr>オリジンサーバーの<wbr>負荷を<wbr>減らし、<wbr>表示を<wbr>速くします。</li>
@@ -85,7 +91,7 @@
 <p>Cloudflareでは、<wbr>これらを<wbr>1つの<wbr>管理画面で<wbr>まとめて<wbr>扱えます。</p>
 <p>無料プランでも、<wbr>CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL証明書、<wbr>DNSが<wbr>含まれます。</p>
 <p>5つの<wbr>言葉を<wbr>別々に<wbr>暗記するより、<wbr>1つの<wbr>通り道に<wbr>備わった<wbr>別々の<wbr>設備と<wbr>して<wbr>並べて<wbr>覚える<wbr>ほうが、<wbr>全体<wbr>像を<wbr>つかみやすくなります。</p>
-<h2>4. どれだけ<wbr>使われているか、<wbr>全Webサイトの<wbr>約27.6%、<wbr>リバースプロキシ市場シェア85.8%と<wbr>いう<wbr>規模</h2>
+<h2 id="s5">4. どれだけ<wbr>使われているか、<wbr>全Webサイトの<wbr>約27.6%、<wbr>リバースプロキシ市場シェア85.8%と<wbr>いう<wbr>規模</h2>
 <figure><img src="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar2.png" alt="図: 上位サイトほどCloudflareのシェアが低い"></figure>
 <p>この<wbr>構造の<wbr>影響力は、<wbr>利用の<wbr>規模に<wbr>表れています。</p>
 <p>Web技術の<wbr>利用状況を<wbr>調査する<wbr>W3Techsに<wbr>よると、<wbr>2026年10月18日時点で、<wbr>Cloudflareは<wbr>全Webサイトの<wbr>27.6%で<wbr>リバースプロキシと<wbr>して<wbr>使われています。</p>
@@ -96,7 +102,7 @@
 <p>外部と<wbr>接続する<wbr>回線の<wbr>容量は、<wbr>合計で<wbr>毎秒<wbr>500テラビット<wbr>（500 Tbps）を<wbr>超えました。</p>
 <p>同社の<wbr>解説では、<wbr>インターネットに<wbr>つながる<wbr>人口の<wbr>およそ95%から<wbr>約50ミリ秒の<wbr>距離に<wbr>あると<wbr>説明されています。</p>
 <p>1つの<wbr>会社の<wbr>障害が、<wbr>多くの<wbr>サイトに<wbr>同時に<wbr>影響しうる<wbr>規模です。</p>
-<h2>5. 2026年の<wbr>変化、<wbr>AIエージェントや<wbr>クローラーを<wbr>仕分ける<wbr>「関所」へ、<wbr>非人間トラフィックの<wbr>入口に<wbr>なる</h2>
+<h2 id="s6">5. 2026年の<wbr>変化、<wbr>AIエージェントや<wbr>クローラーを<wbr>仕分ける<wbr>「関所」へ、<wbr>非人間トラフィックの<wbr>入口に<wbr>なる</h2>
 <figure><img src="https://notes.hibiki-tech.com/images/2026-10-18-request-08438325-bar1.png" alt="図: AI学習目的のクローラー要求は22%から52%へ増加"></figure>
 <p>Cloudflareは、<wbr>Webサイトを<wbr>速く、<wbr>安全に<wbr>する<wbr>関所です。</p>
 <p>2025年から<wbr>2026年に<wbr>かけて、<wbr>この<wbr>関所に<wbr>新しい<wbr>役割が<wbr>加わっています。</p>
@@ -118,7 +124,7 @@
 <p>通すか<wbr>止めるか、<wbr>いくら請求するかを<wbr>決める<wbr>入口に<wbr>なります。</p>
 <p>Cloudflareは<wbr>2026年4月に<wbr>「Agents Week」と<wbr>いう<wbr>発表週間を<wbr>開き、<wbr>エージェント向けの<wbr>基盤づくりを<wbr>進めています。</p>
 <p>すべての<wbr>通信が<wbr>1か所を<wbr>通ると<wbr>いう<wbr>構造は、<wbr>そのまま、<wbr>人間以外の<wbr>アクセスを<wbr>仕分ける<wbr>入口の<wbr>位置でもあります。</p>
-<h2>6. まとめ、<wbr>初学者が<wbr>Cloudflareから<wbr>学べる<wbr>Webインフラの<wbr>基本</h2>
+<h2 id="s7">6. まとめ、<wbr>初学者が<wbr>Cloudflareから<wbr>学べる<wbr>Webインフラの<wbr>基本</h2>
 <p>Cloudflareを<wbr>学ぶ<wbr>価値は、<wbr>この<wbr>会社の<wbr>サービス名を<wbr>覚える<wbr>ことではありません。</p>
 <p>DNSを<wbr>変えると<wbr>通信の<wbr>通り道が<wbr>変わる<wbr>こと。</p>
 <p>通り道を<wbr>1か<wbr>所に<wbr>集めると、<wbr>速くする<wbr>仕組みも<wbr>守る<wbr>仕組みも、<wbr>同じ<wbr>場所に<wbr>足せる<wbr>こと。</p>
@@ -130,7 +136,7 @@
 <p>速さや<wbr>安全性が<wbr>どこで<wbr>効いているのかを<wbr>自分の<wbr>サイトで<wbr>確かめると、<wbr>理解が<wbr>早くなります。</p>
 <p>すべての<wbr>通信が<wbr>1か所を<wbr>通ると<wbr>いう<wbr>ことは、<wbr>そこが<wbr>止まれば<wbr>後ろの<wbr>サイトも<wbr>見えなくなると<wbr>いう<wbr>ことでもあります。</p>
 <p>便利さと、<wbr>1か<wbr>所に<wbr>依存する<wbr>危うさは、<wbr>同じ<wbr>構造から<wbr>生じています。</p>
-<h2>出典</h2>
+<h2 id="s8">出典</h2>
 <ol>
 <li>Cloudflare公式ドキュメント<wbr>「Securely deliver applications with Cloudflare」<wbr>（リバースプロキシと<wbr>通信の<wbr>流れ、<wbr>ネットワーク規模）<wbr> - <a href="https://developers.cloudflare.com/reference-architecture/design-guides/secure-application-delivery/">https://developers.cloudflare.com/reference-architecture/design-guides/secure-application-delivery/</a></li>
 <li>Cloudflare公式ドキュメント<wbr>「WAF concepts」<wbr>（WAFの<wbr>役割と<wbr>検査の<wbr>仕組み）<wbr> - <a href="https://developers.cloudflare.com/waf/concepts/">https://developers.cloudflare.com/waf/concepts/</a></li>
@@ -155,6 +161,8 @@
 <li><a href="../../posts/2026-10-09-data-leak-roundup/">最近<wbr>ホットな<wbr>情報流出まとめ<small>2026年10月9日</small></a></li>
 </ul>
 </section>
+</div>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">目次</h2><ol><li><a href="#s1" class="bx">要旨</a></li><li><a href="#s2" class="bx">1. Cloudflareとは<wbr>何か、<wbr>「CDN会社」ではなく<wbr>サイトの<wbr>前に<wbr>立つリバースプロキシ</a></li><li><a href="#s3" class="bx">2. DNSを<wbr>変えるだけで<wbr>速く、<wbr>安全に<wbr>なる<wbr>仕組み<wbr>（なぜ<wbr>導入手順が<wbr>1ステップで<wbr>済むのか）</a></li><li><a href="#s4" class="bx">3. 最初に<wbr>押さえる<wbr>5つの<wbr>機能<wbr>（CDN、<wbr>WAF、<wbr>DDoS対策、<wbr>SSL/TLS、<wbr>DNS）</a></li><li><a href="#s5" class="bx">4. どれだけ<wbr>使われているか、<wbr>全Webサイトの<wbr>約27.6%、<wbr>リバースプロキシ市場シェア85.8%と<wbr>いう<wbr>規模</a></li><li><a href="#s6" class="bx">5. 2026年の<wbr>変化、<wbr>AIエージェントや<wbr>クローラーを<wbr>仕分ける<wbr>「関所」へ、<wbr>非人間トラフィックの<wbr>入口に<wbr>なる</a></li><li><a href="#s7" class="bx">6. まとめ、<wbr>初学者が<wbr>Cloudflareから<wbr>学べる<wbr>Webインフラの<wbr>基本</a></li><li><a href="#s8" class="bx">出典</a></li></ol></nav>
 </div>
 </article>
 </main>
