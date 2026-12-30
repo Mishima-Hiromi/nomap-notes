@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../style.css?v=6ad46d72">
+<link rel="stylesheet" href="../../style.css?v=58546ee6">
 <meta property="og:image" content="https://notes.hibiki-tech.com/images/2026-10-01-fpga-unroll-hls-formula1.png">
 <meta name="google-adsense-account" content="ca-pub-8065890671425926">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ4YKNLJJ1"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ4YKNLJJ1');</script>
@@ -37,7 +37,7 @@
 <main>
 <article>
 <div class="post-head"><div class="wrap post-top"><div><p class="crumbs"><a class="side-label" href="../../category/tech/">技術</a></p><h1 class="bx">FPGA<wbr>その<wbr>UNROLL、<wbr>回路が<wbr>爆発します：ソフトウェアエンジニアの<wbr>ための<wbr>Vitis HLS</h1>
-<div class="chips"><time datetime="2026-10-01">2026年10月1日</time></div></div><img src="https://notes.hibiki-tech.com/images/2026-10-01-fpga-unroll-hls-formula1.png" alt="" width="1280" height="670"></div></div>
+<div class="chips"><time datetime="2026-10-01">2026年10月1日</time></div></div></div></div>
 <div class="wrap post-grid post-body">
 <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">目次</h2><ol><li><a href="#s1" class="bx">要旨</a></li><li><a href="#s2" class="bx">1. ソフトウェア脳の<wbr>まま<wbr>HLSを<wbr>書くと<wbr>何が<wbr>起きるか</a></li><li><a href="#s3" class="bx">2. UNROLLは<wbr>「回路の<wbr>コピペ」：FF・LUT・DSPが<wbr>展開数に<wbr>比例して<wbr>増える</a></li><li><a href="#s4" class="bx">3. BRAM・URAMの<wbr>ポート数と<wbr>いう<wbr>壁：UNROLLしても<wbr>速くならない<wbr>理由</a></li><li><a href="#s5" class="bx">4. アンチパターン①：外部依存の<wbr>インデックスを<wbr>UNROLL内の<wbr>forで<wbr>参照すると<wbr>MUXが<wbr>爆発する</a></li><li><a href="#s6" class="bx">5. アンチパターン②：UNROLL内の<wbr>除算・剰余が<wbr>巨大な<wbr>除算器を<wbr>複製する</a></li><li><a href="#s7" class="bx">6. アンチパターンと<wbr>ベストプラクティスの<wbr>比較</a></li><li><a href="#s8" class="bx">7. 回路を<wbr>イメージしながら<wbr>書く<wbr>ための<wbr>チェックリスト</a></li><li><a href="#s9" class="bx">出典</a></li></ol></nav>
 <div>

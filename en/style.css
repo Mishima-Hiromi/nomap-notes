@@ -71,6 +71,7 @@ html[lang="en"] .door h2 { font-size:clamp(44px, 5.4vw, 100px); }
 .list-head .wrap { position:relative; }
 .list-head .art { position:absolute; right:clamp(20px, 4vw, 64px); top:50%; width:200px; height:210px; transform:translateY(-50%); }
 @media (min-width:901px) { .list-head .filters { padding-right:240px; } }
+@media (max-width:760px) { .rows a { grid-template-columns:minmax(0, 1fr); padding:22px 0; } .rows .when { flex-direction:row; gap:12px; padding:0; } .rows h3 { font-size:19px; } }
 @media (max-width:900px) { .list-head .art { width:120px; height:130px; top:0; transform:none; } }
 @media (max-width:640px) { .doors { grid-template-columns:1fr; } .door { min-height:0; padding:44px 20px; }
   .door + .door { border-left:0; border-top:1px solid var(--line); } .door h2 { font-size:76px; }
@@ -106,11 +107,12 @@ html[lang="en"] .door h2 { font-size:clamp(44px, 5.4vw, 100px); }
   grid-template-columns:minmax(0, 1.1fr) minmax(0, 1fr); gap:0 36px; align-items:center; }
 .reading .opener:only-child img, .opener.wide img { margin-bottom:0; }
 .rows { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
-.rows a { display:grid; grid-template-columns:150px minmax(0, 1fr); gap:4px 28px; padding:22px 0;
+.rows a { display:grid; grid-template-columns:200px minmax(0, 940px); gap:6px 40px; padding:28px 0;
   border-bottom:1px solid var(--line); text-decoration:none; }
-.rows time { padding-top:4px; }
-.rows h3 { margin:0; font-size:19px; line-height:1.5; }
-.rows p { margin:6px 0 0; font-size:15px; line-height:1.75; color:var(--muted); }
+.rows .when { display:flex; flex-direction:column; gap:4px; padding-top:5px; color:var(--muted); font-size:14px; }
+.rows h3 { margin:0; font-size:22px; line-height:1.5; }
+.rows.lead li:first-child h3 { font-size:clamp(25px, 2.5vw, 40px); line-height:1.4; }
+.rows p { margin:8px 0 0; font-size:16px; line-height:1.8; color:var(--muted); }
 @media (max-width:760px) {
   .reading, .reading .opener:only-child, .opener.wide { grid-template-columns:minmax(0, 1fr); }
   .reading .opener:only-child img, .opener.wide img { margin-bottom:14px; }
