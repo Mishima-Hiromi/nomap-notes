@@ -12,6 +12,7 @@
 
 ## Articles
 
+- [Nichirei (2871 JP): shares hit record high as Oasis weighs a tender offer, company calls it 'one-sided'](https://notes.hibiki-tech.com/en/posts/2027-01-02-nichirei-oasis-tob-consideration-record-high/): A 19% intraday jump on a change report saying Oasis is considering a tender offer, checked against the prices and ownership figures in the filings
 - [Kusuri no Aoki Holdings (3549 JP): higher profit and a 6.02% buyback ceiling](https://notes.hibiki-tech.com/en/posts/2027-01-01-kusuri-aoki-buyback-h1/): Interim operating profit rose 16.5% as the company resolved a JPY 28.5bn buyback ceiling, while the prior JPY 24bn ceiling ended at about JPY 1.38bn
 - [Sankyo Tateyama (5932 JP): operating profit forecast raised 75.0% to JPY 7.0bn, sales and dividend unchanged](https://notes.hibiki-tech.com/en/posts/2026-12-30-sankyo-tateyama-guidance-raise-aluminum-cost/): The company cited higher volume in Europe and Thailand, and aluminum ingot prices that stayed below its initial assumption
 - [Kusuri no Aoki Holdings (3549 JP): 6.02% buyback ceiling approved with higher interim profit](https://notes.hibiki-tech.com/en/posts/2026-12-29-kusuri-aoki-buyback-2q-profit/): Interim sales rose 14.3% and net income 23.7%, while the prior JPY 24bn buyback ceiling ended with only JPY 1.38bn spent
@@ -41,6 +42,5 @@
 - [DISCO (6146 JP): operating profit rose 47.9%, outpacing 32.1% revenue growth](https://notes.hibiki-tech.com/en/posts/2026-10-23-disco-ai-hbm-midterm-earnings/): A Japanese chip-equipment maker's first half, read from its own Japanese-language disclosures
 - [Metaplanet (3350 JP): revenue up 8.4x, and a JPY 95.05bn net loss](https://notes.hibiki-tech.com/en/posts/2026-10-22-company-spotlight-3350/): A bitcoin treasury company on the Tokyo Stock Exchange Standard Market, read straight from its EDINET filings
 - [Takeuchi (6432 JP): revenue up 16.0%, operating profit up 3.4%, and a JPY 15bn buyback](https://notes.hibiki-tech.com/en/posts/2026-10-18-takeuchi-6432-h1-guidance-buyback/): A Japanese compact-excavator maker pairs a modest profit gain with a bigger payout
-- [CaSy (9215 JP): net income up 8.3x after its first consolidated year](https://notes.hibiki-tech.com/en/posts/2026-10-18-company-spotlight-9215/): A Tokyo home-services matching platform, read straight from its EDINET filings
 
-See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (46 articles).
+See https://notes.hibiki-tech.com/en/sitemap.xml for the full list (47 articles).
